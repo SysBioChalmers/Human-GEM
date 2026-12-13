@@ -7,7 +7,7 @@ changed value; further columns (a note, a source) are ignored. entity is a react
 (MAR), metabolite (MAM) or gene (ENSG) id, and field is one of:
 
   - name (reactions, metabolites and genes), formula and charge (metabolites), ec-code,
-    rxnFrom, references, notes, gene_reaction_rule, metabolites, lower_bound and upper_bound (reactions), in
+    rxnFrom, references, notes, subsystem, gene_reaction_rule, metabolites, lower_bound and upper_bound (reactions), in
     model/Human-GEM.yml; several EC numbers are joined by ";"; gene_reaction_rule is written
     with gene symbols, which the script maps to the Ensembl ids of the genes section;
     metabolites is a ";"-separated list of id:coefficient pairs;
@@ -37,7 +37,7 @@ TSV = {"MAR": Path("model/reactions.tsv"), "MAM": Path("model/metabolites.tsv"),
        "ENSG": Path("model/genes.tsv")}
 SECTION = {"MAR": "reactions", "MAM": "metabolites", "ENSG": "genes"}
 BOUNDS = {"lower_bound", "upper_bound"}
-YAML_FIELDS = {"MAR": {"name", "ec-code", "rxnFrom", "references", "gene_reaction_rule", "metabolites", "notes"} | BOUNDS,
+YAML_FIELDS = {"MAR": {"name", "ec-code", "rxnFrom", "references", "gene_reaction_rule", "metabolites", "notes", "subsystem"} | BOUNDS,
                "MAM": {"name", "formula", "charge"},
                "ENSG": {"name"}}
 # Field order of a reaction entry, as raven_toolbox.io.write_yaml_model writes it.
@@ -164,6 +164,9 @@ class Model:
             return ";".join(codes)
         if field not in blocks:
             return ""
+        if field == "subsystem":
+            first, end = blocks[field]
+            return parse(self.lines[first + 1][len("      - "):]) if end == first + 2 else ""
         if field == "metabolites":
             first, end = blocks[field]
             pairs = (self.lines[i][len("      - "):].split(": ") for i in range(first + 1, end))
@@ -176,6 +179,10 @@ class Model:
         blocks = self.fields(section, entry)
         if field == "ec-code":
             self._set_ec(blocks, entry, value)
+        elif field == "subsystem":
+            first, end = blocks[field]
+            assert end == first + 2, (entry, field)
+            self.lines[first + 1] = f"      - {render(value)}"
         elif field == "metabolites":
             first, end = blocks[field]
             pairs = [pair.rsplit(":", 1) for pair in value.split(";")]
@@ -228,6 +235,11 @@ class Model:
         start, end = self.entries[(section, entry)]
         del self.lines[start:end]
         self.index()
+
+    def subsystems(self) -> set:
+        """The subsystem names used by the reactions."""
+        return {self.lines[i + 1][len("      - "):] for i, line in enumerate(self.lines)
+                if line == "    - subsystem:"}
 
     def rule_users(self, gene: str) -> list[str]:
         """The reactions whose gene_reaction_rule contains the gene id."""
@@ -340,6 +352,9 @@ def apply(rows: list[dict], root: Path = Path(".")) -> tuple[Counter, list[str],
             section = SECTION[kind]
             if (section, entity) not in model.entries:
                 problems.append(f"{entity}: not in {YML}")
+                continue
+            if field == "subsystem" and after not in model.subsystems():
+                problems.append(f"{entity} subsystem: {after!r} is not a subsystem used in {YML}")
                 continue
             current = model.get(section, entity, field)
             same = same_charge if field == "charge" or field in BOUNDS else str.__eq__
