@@ -1,17 +1,17 @@
 ### Graded gene essentiality vs Hart 2015 (task-scope analysis)
 
-Run: pull request #1189, 2026-11-10.
+Run: pull request #1196, 2026-12-13.
 
 Scored over every model gene that Hart 2015 scored in the cell line (`genes`); a gene outside the cell line's context model counts as non-essential, with growth ratio 1.0. The `all` row: essential in every cell line against a fitness gene in every cell line, over the genes Hart scored in every cell line (Human1 used every Hart gene).
 
 | cellLine | genes | allTaskMCC | allTaskFP | viabilityMCC | viabilityFP | growthAUROC | growthAUPRC | baseRate | capabilityOnly |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| DLD1 | 2651 | 0.3422 | 137 | 0.3619 | 101 | 0.6441 | 0.2644 | 0.126 | 45 |
-| GBM | 2651 | 0.2922 | 142 | 0.3122 | 111 | 0.6247 | 0.2422 | 0.1316 | 37 |
-| HCT116 | 2711 | 0.3563 | 128 | 0.3503 | 109 | 0.6447 | 0.2741 | 0.1394 | 31 |
-| HELA | 2713 | 0.3089 | 167 | 0.3018 | 143 | 0.6455 | 0.2224 | 0.1102 | 35 |
-| RPE1 | 2651 | 0.2313 | 172 | 0.2615 | 136 | 0.6187 | 0.1963 | 0.1083 | 38 |
-| all | 2648 | 0.3034 | 174 | 0.3248 | 146 | 0.6357 | 0.2394 | 0.1231 |  |
+| DLD1 | 2651 | 0.3394 | 137 | 0.3581 | 104 | 0.6435 | 0.2616 | 0.126 | 41 |
+| GBM | 2651 | 0.2912 | 143 | 0.3122 | 111 | 0.6247 | 0.2422 | 0.1316 | 38 |
+| HCT116 | 2711 | 0.3563 | 128 | 0.3541 | 108 | 0.6464 | 0.2767 | 0.1394 | 31 |
+| HELA | 2713 | 0.3089 | 167 | 0.3007 | 141 | 0.6445 | 0.2224 | 0.1102 | 38 |
+| RPE1 | 2651 | 0.2313 | 172 | 0.2594 | 138 | 0.6183 | 0.1951 | 0.1083 | 36 |
+| all | 2648 | 0.3043 | 173 | 0.3227 | 148 | 0.6357 | 0.2392 | 0.1231 |  |
 
 ### Run environment
 
@@ -22,10 +22,13 @@ ftINIT steps that kept an unproven incumbent (time limit or unconverged tie-brea
 
 ### Gene essentiality: effect of this change (vs `develop`)
 
-Checked **5** gene(s) directly affected plus **1383** more that share a metabolite with one of them.
+Checked **1** gene(s) directly affected plus **1403** more that share a metabolite with one of them.
 
-**Likely noise** (8 gene(s), <3/5 lines): CA13, FPGS, MPC1, MPC2, MTHFD1, PISD, RDH5, SLC36A1.
+**Growth effect changed** (vs Hart 2015):
+- NAMPT: 4/5 lines, knockout now blocks growth -- :warning: mixed across lines
 
-**No change:** 1380 gene(s).
+**Likely noise** (3 gene(s), <3/5 lines): FPGS, RDH5, SLC36A1.
+
+**No change:** 1400 gene(s).
 
 Full per-gene, per-line detail (every gene checked, not just the ones named above): [gene-essential-diff.csv](gene-essential-diff.csv).
