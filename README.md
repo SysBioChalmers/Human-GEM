@@ -1,7 +1,7 @@
 # Human-GEM: The generic genome-scale metabolic model of _Homo sapiens_
 [![GitHub version](https://badge.fury.io/gh/sysbiochalmers%2FHuman-GEM.svg)](https://badge.fury.io/gh/sysbiochalmers%2FHuman-GEM)
 [![DOI](https://zenodo.org/badge/105752644.svg)](https://zenodo.org/badge/latestdoi/105752644)<!-- ALL-CONTRIBUTORS-BADGE:START - Do not remove or modify this section -->
-[![All Contributors](https://img.shields.io/badge/all_contributors-46-success.svg)](#contributors)
+[![All Contributors](https://img.shields.io/badge/all_contributors-49-success.svg)](#contributors)
 <!-- ALL-CONTRIBUTORS-BADGE:END --> 
 
 ### Brief model description
@@ -143,11 +143,15 @@ Human-GEM is built by everyone who reports an error, brings the evidence for a c
     <tr>
       <td align="center" valign="top" width="12.5%"><a href="https://github.com/h-escoffier"><img src="https://avatars.githubusercontent.com/u/85628846?v=4?s=48" width="48px;" alt="Hugues Esc_"/><br /><sub><b>Hugues Esc_</b></sub></a><br /><a href="https://github.com/SysBioChalmers/Human-GEM/issues?q=author%3Ah-escoffier" title="Bug reports">🐛</a> <a href="https://github.com/SysBioChalmers/Human-GEM/commits?author=h-escoffier" title="Code">💻</a></td>
       <td align="center" valign="top" width="12.5%"><a href="https://github.com/CadavidJoseL"><img src="https://avatars.githubusercontent.com/u/62765618?v=4?s=48" width="48px;" alt="Jose L. Cadavid"/><br /><sub><b>Jose L. Cadavid</b></sub></a><br /><a href="https://github.com/SysBioChalmers/Human-GEM/issues?q=author%3ACadavidJoseL" title="Bug reports">🐛</a> <a href="#research-CadavidJoseL" title="Research">🔬</a></td>
+      <td align="center" valign="top" width="12.5%"><a href="https://github.com/klaasbuijs"><img src="https://avatars.githubusercontent.com/u/4895971?v=4?s=48" width="48px;" alt="klaasbuijs"/><br /><sub><b>klaasbuijs</b></sub></a><br /><a href="https://github.com/SysBioChalmers/Human-GEM/issues?q=author%3Aklaasbuijs" title="Bug reports">🐛</a> <a href="#research-klaasbuijs" title="Research">🔬</a></td>
       <td align="center" valign="top" width="12.5%"><a href="https://github.com/liamkelley93"><img src="https://avatars.githubusercontent.com/u/9171240?v=4?s=48" width="48px;" alt="Liam"/><br /><sub><b>Liam</b></sub></a><br /><a href="https://github.com/SysBioChalmers/Human-GEM/issues?q=author%3Aliamkelley93" title="Bug reports">🐛</a> <a href="https://github.com/SysBioChalmers/Human-GEM/commits?author=liamkelley93" title="Code">💻</a></td>
       <td align="center" valign="top" width="12.5%"><a href="https://github.com/mpagni12"><img src="https://avatars.githubusercontent.com/u/45748199?v=4?s=48" width="48px;" alt="Marco Pagni"/><br /><sub><b>Marco Pagni</b></sub></a><br /><a href="https://github.com/SysBioChalmers/Human-GEM/issues?q=author%3Ampagni12" title="Bug reports">🐛</a> <a href="#research-mpagni12" title="Research">🔬</a></td>
       <td align="center" valign="top" width="12.5%"><a href="https://github.com/Rasools"><img src="https://avatars.githubusercontent.com/u/22166601?v=4?s=48" width="48px;" alt="Rasool Saghaleyni"/><br /><sub><b>Rasool Saghaleyni</b></sub></a><br /><a href="#research-Rasools" title="Research">🔬</a> <a href="#ideas-Rasools" title="Ideas, Planning, & Feedback">🤔</a></td>
       <td align="center" valign="top" width="12.5%"><a href="https://orcid.org/0000-0003-3947-488X"><img src="https://avatars.githubusercontent.com/u/3072880?v=4?s=48" width="48px;" alt="smoretti"/><br /><sub><b>smoretti</b></sub></a><br /><a href="https://github.com/SysBioChalmers/Human-GEM/issues?q=author%3Asmoretti" title="Bug reports">🐛</a> <a href="#research-smoretti" title="Research">🔬</a></td>
       <td align="center" valign="top" width="12.5%"><a href="https://github.com/stairs"><img src="https://avatars.githubusercontent.com/u/6586371?v=4?s=48" width="48px;" alt="stairs"/><br /><sub><b>stairs</b></sub></a><br /><a href="https://github.com/SysBioChalmers/Human-GEM/issues?q=author%3Astairs" title="Bug reports">🐛</a> <a href="#research-stairs" title="Research">🔬</a></td>
+    </tr>
+    <tr>
+      <td align="center" valign="top" width="12.5%"><a href="https://github.com/sun45353-png"><img src="https://avatars.githubusercontent.com/u/290336007?v=4?s=48" width="48px;" alt="sun45353-png"/><br /><sub><b>sun45353-png</b></sub></a><br /><a href="https://github.com/SysBioChalmers/Human-GEM/issues?q=author%3Asun45353-png" title="Bug reports">🐛</a> <a href="#research-sun45353-png" title="Research">🔬</a></td>
     </tr>
   </tbody>
 </table>
@@ -178,6 +182,7 @@ Human-GEM is built by everyone who reports an error, brings the evidence for a c
 <a href="https://github.com/HanWeishang" title="Weishang Han: bug reports"><img src="https://avatars.githubusercontent.com/u/104333317?v=4?s=32" width="32px;" alt="Weishang Han"/></a>
 <a href="https://github.com/wshao1" title="wshao1: bug reports"><img src="https://avatars.githubusercontent.com/u/50877702?v=4?s=32" width="32px;" alt="wshao1"/></a>
 <a href="https://github.com/XuhangLi" title="Xuhang Li: bug reports"><img src="https://avatars.githubusercontent.com/u/41695293?v=4?s=32" width="32px;" alt="Xuhang Li"/></a>
+<a href="https://github.com/zhangyucheng0111" title="Zhang Yucheng: bug reports"><img src="https://avatars.githubusercontent.com/u/204652417?v=4?s=32" width="32px;" alt="Zhang Yucheng"/></a>
 </p>
 
 <!-- markdownlint-restore -->
