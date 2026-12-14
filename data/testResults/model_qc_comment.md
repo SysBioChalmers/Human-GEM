@@ -6,7 +6,7 @@
 | --- | --- |
 | Model &amp; network checks (24) | :x: **1** regression(s) |
 | Model file &amp; metabolic tasks (8) | :white_check_mark: all pass |
-| MEMOTE | :sparkles: **63.9%** (core subset) |
+| MEMOTE | :sparkles: **65.0%** (full suite) |
 | Full report | [model_qc_summary.md](model_qc_summary.md) |
 
 **Regression(s):**

@@ -111,7 +111,7 @@ _The alarm and the warning flag only directions that the estimated ΔG'm makes v
 
 </details>
 
-_Full suite: 64.9%, from an earlier model version; comment_ `/run memote` _to update it._
+**Full suite: 65.0%** &nbsp; +0.1 :white_check_mark: &middot; _for this model version._
 
 _The total above is the fast core subset, run on every push. Comment_ `/run memote` _to run the full suite on this pull request; the summary shows it while the model is unchanged._
 
