@@ -1,7 +1,7 @@
 # Human-GEM: The generic genome-scale metabolic model of _Homo sapiens_
 [![GitHub version](https://badge.fury.io/gh/sysbiochalmers%2FHuman-GEM.svg)](https://badge.fury.io/gh/sysbiochalmers%2FHuman-GEM)
 [![DOI](https://zenodo.org/badge/105752644.svg)](https://zenodo.org/badge/latestdoi/105752644)<!-- ALL-CONTRIBUTORS-BADGE:START - Do not remove or modify this section -->
-[![All Contributors](https://img.shields.io/badge/all_contributors-46-success.svg)](#contributors)
+[![All Contributors](https://img.shields.io/badge/all_contributors-49-success.svg)](#contributors)
 <!-- ALL-CONTRIBUTORS-BADGE:END --> 
 
 ### Brief model description
@@ -166,18 +166,21 @@ Human-GEM is built by everyone who reports an error, brings the evidence for a c
 <a href="https://github.com/jorgemlferreira" title="Jorge Ferreira: bug reports"><img src="https://avatars.githubusercontent.com/u/10344158?v=4?s=32" width="32px;" alt="Jorge Ferreira"/></a>
 <a href="https://github.com/juliette-cooke" title="Juliette: bug reports"><img src="https://avatars.githubusercontent.com/u/90753730?v=4?s=32" width="32px;" alt="Juliette"/></a>
 <a href="https://github.com/jreimertz" title="Justin Reimertz: bug reports"><img src="https://avatars.githubusercontent.com/u/119626411?v=4?s=32" width="32px;" alt="Justin Reimertz"/></a>
+<a href="https://github.com/klaasbuijs" title="klaasbuijs: bug reports"><img src="https://avatars.githubusercontent.com/u/4895971?v=4?s=32" width="32px;" alt="klaasbuijs"/></a>
 <a href="https://github.com/manas-kohli" title="manas-kohli: bug reports"><img src="https://avatars.githubusercontent.com/u/5028979?v=4?s=32" width="32px;" alt="manas-kohli"/></a>
 <a href="https://mmtf.dev" title="Mehmet Efe Akça: bug reports"><img src="https://avatars.githubusercontent.com/u/13402668?v=4?s=32" width="32px;" alt="Mehmet Efe Akça"/></a>
 <a href="https://github.com/mfcesur" title="Müberra Fatma Cesur: bug reports"><img src="https://avatars.githubusercontent.com/u/84909981?v=4?s=32" width="32px;" alt="Müberra Fatma Cesur"/></a>
 <a href="https://uni-tuebingen.de/en/206112" title="Nantia Leonidou: bug reports"><img src="https://avatars.githubusercontent.com/u/28543617?v=4?s=32" width="32px;" alt="Nantia Leonidou"/></a>
 <a href="https://github.com/zrf492174" title="Runfeng Zhang: bug reports"><img src="https://avatars.githubusercontent.com/u/103118149?v=4?s=32" width="32px;" alt="Runfeng Zhang"/></a>
 <a href="https://github.com/simas232" title="Simonas Marcišauskas: ideas, planning, & feedback"><img src="https://avatars.githubusercontent.com/u/11994076?v=4?s=32" width="32px;" alt="Simonas Marcišauskas"/></a>
+<a href="https://github.com/sun45353-png" title="sun45353-png: bug reports"><img src="https://avatars.githubusercontent.com/u/290336007?v=4?s=32" width="32px;" alt="sun45353-png"/></a>
 <a href="https://github.com/szkabel" title="szkabel: bug reports"><img src="https://avatars.githubusercontent.com/u/14231791?v=4?s=32" width="32px;" alt="szkabel"/></a>
 <a href="https://github.com/tom-hobbs" title="Thomas Hobbs: bug reports"><img src="https://avatars.githubusercontent.com/u/186342818?v=4?s=32" width="32px;" alt="Thomas Hobbs"/></a>
 <a href="https://github.com/TunahanCakir" title="TunahanCakir: bug reports"><img src="https://avatars.githubusercontent.com/u/71440332?v=4?s=32" width="32px;" alt="TunahanCakir"/></a>
 <a href="https://github.com/HanWeishang" title="Weishang Han: bug reports"><img src="https://avatars.githubusercontent.com/u/104333317?v=4?s=32" width="32px;" alt="Weishang Han"/></a>
 <a href="https://github.com/wshao1" title="wshao1: bug reports"><img src="https://avatars.githubusercontent.com/u/50877702?v=4?s=32" width="32px;" alt="wshao1"/></a>
 <a href="https://github.com/XuhangLi" title="Xuhang Li: bug reports"><img src="https://avatars.githubusercontent.com/u/41695293?v=4?s=32" width="32px;" alt="Xuhang Li"/></a>
+<a href="https://github.com/zhangyucheng0111" title="Zhang Yucheng: bug reports"><img src="https://avatars.githubusercontent.com/u/204652417?v=4?s=32" width="32px;" alt="Zhang Yucheng"/></a>
 </p>
 
 <!-- markdownlint-restore -->
