@@ -496,6 +496,35 @@
       "contributions": [
         "bug"
       ]
+    },
+    {
+      "login": "sun45353-png",
+      "name": "sun45353-png",
+      "avatar_url": "https://avatars.githubusercontent.com/u/290336007?v=4",
+      "profile": "https://github.com/sun45353-png",
+      "contributions": [
+        "bug",
+        "research"
+      ]
+    },
+    {
+      "login": "klaasbuijs",
+      "name": "klaasbuijs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4895971?v=4",
+      "profile": "https://github.com/klaasbuijs",
+      "contributions": [
+        "bug",
+        "research"
+      ]
+    },
+    {
+      "login": "zhangyucheng0111",
+      "name": "Zhang Yucheng",
+      "avatar_url": "https://avatars.githubusercontent.com/u/204652417?v=4",
+      "profile": "https://github.com/zhangyucheng0111",
+      "contributions": [
+        "bug"
+      ]
     }
   ],
   "repoType": "github",
