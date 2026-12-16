@@ -3,30 +3,58 @@
 _This is the full, per-check breakdown behind the pull-request comment's summary table._ _Row names link to their explanation in the [testResults README](README.md)._
 
 ### Model & network checks
-_Duplicate keys (model unloadable) and no growth block the merge; every other row is a non-blocking report._
+_Rows marked **(gate)** block the merge; every other row is a non-blocking report._
 
-| Check | Result | &Delta; vs `develop` | |
+#### Loading and growth
+
+| Check | Result | &Delta; vs `main` | |
 | --- | ---: | ---: | :---: |
-| [Duplicate `!!omap` keys](README.md#duplicate-omap-keys) | 0 | 0 | :white_check_mark: |
-| [Growth (biomass producible)](README.md#growth-biomass-producible) | 1.9 | 0 | :white_check_mark: |
-| [Reactions with no metabolites](README.md#reactions-with-no-metabolites) | 0 | 0 | :white_check_mark: |
-| [Model / annotation-table inconsistencies](README.md#model--annotation-table-inconsistencies) | 0 | 0 | :white_check_mark: |
-| [Removed reactions or metabolites not deprecated](README.md#removed-reactions-or-metabolites-not-deprecated) | 0 | 0 | :white_check_mark: |
+| [Duplicate `!!omap` keys](README.md#duplicate-omap-keys) **(gate)** | 0 | 0 | :white_check_mark: |
+| [Growth (biomass producible)](README.md#growth-biomass-producible) **(gate)** | 1.9 | 0 | :white_check_mark: |
+
+#### Reaction directions
+
+_The alarm and the warning flag only directions that the estimated ΔG'm makes very unlikely; the alarm also flags a reaction that can release O2. Most reactions have no ΔG estimate, so a reaction without an alarm or warning is not shown to have the right direction._
+
+| Check | Result | &Delta; vs `main` | |
+| --- | ---: | ---: | :---: |
+| [Reaction directions: alarm](README.md#reaction-directions-alarm) **(gate)** | 0 | new | :white_check_mark: |
+| [Reaction directions: warning](README.md#reaction-directions-warning) | [70](qc_reversibility.csv) | new | :warning: |
+| [Outdated ΔG estimates](README.md#outdated-δg-estimates) | 0 | new | :white_check_mark: |
+
+#### Mass and charge
+
+| Check | Result | &Delta; vs `main` | |
+| --- | ---: | ---: | :---: |
 | [Metabolites missing formula](README.md#metabolites-missing-formula) | 0 | 0 | :white_check_mark: |
 | [Metabolites missing charge](README.md#metabolites-missing-charge) | 0 | 0 | :white_check_mark: |
-| [Reaction bound / GPR issues](README.md#reaction-bound--gpr-issues) | 0 | 0 | :white_check_mark: |
-| [Naming issues (missing or inconsistent)](README.md#naming-issues-missing-or-inconsistent) | 0 | 0 | :white_check_mark: |
+| [Mass-imbalanced reactions](README.md#mass-imbalanced-reactions) | 0 | -69 | :sparkles: |
+| [Charge-imbalanced reactions](README.md#charge-imbalanced-reactions) | [87](balance_results.csv) | -85 | :sparkles: |
+| [Structure vs formula/charge inconsistencies](README.md#structure-vs-formulacharge-inconsistencies) | [48](qc_structure_consistency.csv) | -9 | :sparkles: |
+
+#### Network structure
+
+| Check | Result | &Delta; vs `main` | |
+| --- | ---: | ---: | :---: |
+| [Reactions with no metabolites](README.md#reactions-with-no-metabolites) | 0 | 0 | :white_check_mark: |
 | [Exact-duplicate reaction groups](README.md#exact-duplicate-reaction-groups) | 0 | 0 | :white_check_mark: |
+| [Reactions flagged as MACAW duplicates](README.md#reactions-flagged-as-macaw-duplicates) | [338](macaw_results.tsv) | -2 | :sparkles: |
+| [Twin reactions with a missing or conflicting EC number](README.md#twin-reactions-with-a-missing-or-conflicting-ec-number) | 0 | new | :white_check_mark: |
+| [Reactions flagged by MACAW dead-end test](README.md#reactions-flagged-by-macaw-dead-end-test) | [1382](macaw_results.tsv) | +271 | :x: |
 | [Reactions split across compartments](README.md#reactions-split-across-compartments) | [26](qc_split_compartments.csv) | 0 | :warning: |
+| [Reaction bound / GPR issues](README.md#reaction-bound--gpr-issues) | 0 | 0 | :white_check_mark: |
 | [Unused metabolites](README.md#unused-metabolites) | 0 | 0 | :white_check_mark: |
 | [Unused genes](README.md#unused-genes) | 0 | 0 | :white_check_mark: |
+
+#### Identifiers and annotation
+
+| Check | Result | &Delta; vs `main` | |
+| --- | ---: | ---: | :---: |
+| [Model / annotation-table inconsistencies](README.md#model--annotation-table-inconsistencies) | 0 | 0 | :white_check_mark: |
+| [Removed reactions or metabolites not deprecated](README.md#removed-reactions-or-metabolites-not-deprecated) | 0 | 0 | :white_check_mark: |
+| [Naming issues (missing or inconsistent)](README.md#naming-issues-missing-or-inconsistent) | 0 | 0 | :white_check_mark: |
 | [Malformed cross-references](README.md#malformed-cross-references) | 0 | 0 | :white_check_mark: |
 | [Cross-refs inconsistent across compartments](README.md#cross-refs-inconsistent-across-compartments) | 0 | 0 | :white_check_mark: |
-| [Reactions flagged by MACAW dead-end test](README.md#reactions-flagged-by-macaw-dead-end-test) | [1111](macaw_results.tsv) | 0 | :warning: |
-| [Reactions flagged as MACAW duplicates](README.md#reactions-flagged-as-macaw-duplicates) | [340](macaw_results.tsv) | 0 | :warning: |
-| [Mass-imbalanced reactions](README.md#mass-imbalanced-reactions) | [69](balance_results.csv) | 0 | :warning: |
-| [Charge-imbalanced reactions](README.md#charge-imbalanced-reactions) | [172](balance_results.csv) | 0 | :warning: |
-| [Structure vs formula/charge inconsistencies](README.md#structure-vs-formulacharge-inconsistencies) | [57](qc_structure_consistency.csv) | 0 | :warning: |
 
 ### Model file and metabolic tasks
 
@@ -38,16 +66,18 @@ _Duplicate keys (model unloadable) and no growth block the merge; every other ro
 | [YAML lint](README.md#yaml-lint) | pass | :white_check_mark: |
 | [Essential metabolic tasks](README.md#essential-metabolic-tasks) | 57 passed | :white_check_mark: |
 | [Verification metabolic tasks](README.md#verification-metabolic-tasks) | 21 passed | :white_check_mark: |
+| [Task files readable by RAVEN](README.md#task-files-readable-by-raven) | pass | :white_check_mark: |
+| [Growth task with MAR00021 (animal GEMs)](README.md#growth-task-with-mar00021-animal-gems) | pass | :white_check_mark: |
 
 ### [MEMOTE](README.md#memote)
 
-**Total score: 63.8%** (core subset) &nbsp; 0
+**Total score: 63.9%** (core subset) &nbsp; +0.1 :white_check_mark:
 
 | Section | Score | &Delta; vs base |
 | --- | ---: | ---: |
-| consistency | 42.5% | 0 |
+| consistency | 42.6% | +0.1 :white_check_mark: |
 | annotation_met | 77.7% | 0 |
-| annotation_rxn | 76.4% | 0 |
+| annotation_rxn | 76.3% | -0.1 :warning: |
 | annotation_gene | 46.7% | 0 |
 | annotation_sbo | 81.8% | 0 |
 
@@ -55,15 +85,15 @@ _Duplicate keys (model unloadable) and no growth block the merge; every other ro
 
 | Section | Test | Score |
 | --- | --- | ---: |
-| Consistency | Mass Balance | 99.3% |
-| Consistency | Charge Balance | 98.2% |
+| Consistency | Mass Balance | 99.4% |
+| Consistency | Charge Balance | 98.8% |
 | Consistency | Metabolite Connectivity | 100.0% |
 | Annotation - Metabolites | Presence of Metabolite Annotation | 100.0% |
-| Annotation - Metabolites | Metabolite Annotations Per Database | 47.4% |
-| Annotation - Metabolites | Metabolite Annotation Conformity Per Database | 63.3% |
+| Annotation - Metabolites | Metabolite Annotations Per Database | 47.1% |
+| Annotation - Metabolites | Metabolite Annotation Conformity Per Database | 63.6% |
 | Annotation - Metabolites | Uniform Metabolite Identifier Namespace | 100.0% |
 | Annotation - Reactions | Presence of Reaction Annotation | 100.0% |
-| Annotation - Reactions | Reaction Annotations Per Database | 27.8% |
+| Annotation - Reactions | Reaction Annotations Per Database | 27.5% |
 | Annotation - Reactions | Reaction Annotation Conformity Per Database | 77.8% |
 | Annotation - Reactions | Uniform Reaction Identifier Namespace | 100.0% |
 | Annotation - Genes | Presence of Gene Annotation | 100.0% |
@@ -81,7 +111,7 @@ _Duplicate keys (model unloadable) and no growth block the merge; every other ro
 
 </details>
 
-_Full suite: 64.9%, from an earlier model version; comment_ `/run memote` _to update it._
+**Full suite: 65.0%** &nbsp; +0.1 :white_check_mark: &middot; _for this model version._
 
 _The total above is the fast core subset, run on every push. Comment_ `/run memote` _to run the full suite on this pull request; the summary shows it while the model is unchanged._
 

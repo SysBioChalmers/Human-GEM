@@ -23,10 +23,32 @@ When creating the issue, please make sure:
 
 Feel free to also comment on any of the [open issues](https://github.com/SysBioChalmers/Human-GEM/issues).
 
+To propose a specific correction or addition to the model, use the **Curation proposal** issue template. It asks for the current state, the evidence, the proposed change, counter-arguments and the expected effect.
+
+### Labels and issue lifecycle
+
+| Label | Meaning |
+| --- | --- |
+| `bug` | The model or code is wrong. |
+| `feature` | Something new: a reaction, pathway, dataset or function. |
+| `discussion` | A decision is needed before anyone implements a change. |
+| `question` | A question about the model or its use. |
+| `wip` | A pull request for this issue is open. |
+| `fixed in develop` | The change is merged into `develop` and will be in the next release. |
+
+An issue moves through these steps:
+
+1. A maintainer sets `bug`, `feature`, `question` or `discussion`.
+2. When a pull request with `Closes #nnn` in its description is opened against `develop`, issue `#nnn` gets `wip`.
+3. When that pull request is merged, `wip` is replaced by `fixed in develop`. The issue stays open, because the change is not yet released.
+4. At the next release, `fixed in develop` is removed and the issue is closed.
+
+Steps 2 and 3 are done by the `Issue labels` workflow (`.github/workflows/issue-labels.yml`), and step 4 by the `Release` workflow (`.github/workflows/release.yml`), which comments on each closed issue with the release that contains its fix. An issue that will not be implemented is closed as "not planned", and a duplicate is closed as "duplicate" with a link to the other issue.
+
 
 ### Contributing to the model/annotation
 
-If you want to contribute to the model with some additions or improvements, please always start by raising an issue for asking/describing what you want to achieve. This way, we reduce the risk of duplicated efforts and you may also get suggestions on how to best proceed, e.g. there may be half-finished work in some branch that you could work with. Also, feel free to browse our [open issues](https://github.com/SysBioChalmers/Human-GEM/issues) and our [ongoing projects](https://github.com/SysBioChalmers/Human-GEM/projects): Anything tagged with "help wanted" is open to whoever wants to implement it.
+If you want to contribute to the model with some additions or improvements, please always start by raising an issue for asking/describing what you want to achieve (for model changes, use the Curation proposal template). This way, we reduce the risk of duplicated efforts and you may also get suggestions on how to best proceed, e.g. there may be half-finished work in some branch that you could work with. Also, feel free to browse our [open issues](https://github.com/SysBioChalmers/Human-GEM/issues) and our [ongoing projects](https://github.com/SysBioChalmers/Human-GEM/projects): Anything tagged with "help wanted" is open to whoever wants to implement it.
 
 
 Here's how to set up Human-GEM to contribute small features or changes. This should work for most curation work.
@@ -80,9 +102,17 @@ More examples [here](https://github.com/SysBioChalmers/Human-GEM/commits/main). 
 
 ### Crediting contributors
 
-Everyone who contributes is credited in the `Contributors` section of the `README`, using [all-contributors](https://allcontributors.org).
+Everyone who contributes is credited in the [Contributors](../README.md#contributors) section of the `README`, in the style of [all-contributors](https://allcontributors.org). That includes reporting an error in the model, not only writing code: most of the corrections in Human-GEM started as an issue.
 
-To credit someone, a maintainer comments `@all-contributors please add @username for bug, code` on any issue or pull request, listing one or more contribution types separated by commas. Human-GEM uses six consolidated types (the full all-contributors set is in the [emoji key](https://allcontributors.org/docs/en/emoji-key)):
+**If you contributed**, you do not have to do anything. When your issue is fixed or your pull request is merged, a maintainer credits you, and you get a thank-you on that issue or pull request once you are in the list. If you think you were missed, say so in any issue.
+
+**Maintainers** credit someone by commenting on any issue or pull request, one line per person:
+
+```
+/credit @username bug, research
+```
+
+Human-GEM uses six types:
 
 | Type | | Used for |
 |---|:--:|---|
@@ -93,7 +123,15 @@ To credit someone, a maintainer comments `@all-contributors please add @username
 | `doc` | 📖 | documentation and tutorials |
 | `ideas` | 🤔 | ideas, planning, and coordination |
 
-A GitHub Action (`.github/workflows/add-contributor.yml`) picks up the comment, updates `.all-contributorsrc` and the `README` with the [all-contributors CLI](https://github.com/all-contributors/all-contributors-cli), and opens a pull request against `develop`, which is merged after review. Crediting on `develop`, rather than the default `main` where the retired all-contributors bot added them, keeps the credit when `main` is rebuilt from `develop` at release.
+What happens then (`.github/workflows/add-contributor.yml`):
+
+1. **After a merge into `develop`**, the workflow comments on the pull request with a ready-made `/credit` line for each person involved who is not in the list yet: the authors of the issues it closes (`bug`, or `ideas` for a `feature` issue) and the author of the pull request (`research` for `model/` or `data/`, `code` for code, `doc` for Markdown). Nothing is credited until a maintainer replies with those lines, edited where needed. People already in the list are not suggested again; add a new type for them with `/credit` yourself.
+2. **On a `/credit` comment**, the person is added to a single open pull request, `contributors/pending`, against `develop`. The answer is added under the command: a link to that pull request, or what was wrong (an unknown type, an unknown user, already credited). Later `/credit` comments are added to the same pull request until it is merged, so there is one pull request to review rather than one per person.
+3. **When that pull request is merged**, each person is thanked on the issue or pull request where they were credited, with a link to the list.
+
+The list is kept in `.all-contributorsrc`, and the table in the `README` is generated from it by `code/contributors.py`. The `README` groups people in tiers by the number of contribution types they are credited for (`tiers` in `.all-contributorsrc`). To change the list by hand (for example a renamed GitHub account), edit `.all-contributorsrc` and run `python code/contributors.py generate`; `python code/contributors.py check` fails if a type is unknown, a person is listed twice, or the `README` is out of date. `python code/contributors.py add <username> <types>` does what `/credit` does, without the pull request.
+
+The older `@all-contributors please add @username for bug` is still understood. The workflow acts on comments as it is on `main`, so a change to it takes effect after the next release.
 
 ### Releasing a new version
 

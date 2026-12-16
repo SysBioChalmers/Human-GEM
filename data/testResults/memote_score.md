@@ -4,18 +4,18 @@
 
 Mode: core subset.
 
-Model version: f3352ccbc7fc.
+Model version: 4acfca926b07.
 Skipped (slow) tests: test_stoichiometric_consistency, test_unconserved_metabolites, test_inconsistent_min_stoichiometry, test_detect_energy_generating_cycles, test_find_stoichiometrically_balanced_cycles, test_blocked_reactions, test_find_reactions_unbounded_flux_default_condition, test_find_metabolites_not_produced_with_open_bounds, test_find_metabolites_not_consumed_with_open_bounds, test_number_independent_conservation_relations, test_matrix_rank, test_degrees_of_freedom.
 
-**Total score: 63.8%**
+**Total score: 63.9%**
 
 ### Section scores
 
 | Section | Score |
 | --- | ---: |
-| consistency | 42.5% |
+| consistency | 42.6% |
 | annotation_met | 77.7% |
-| annotation_rxn | 76.4% |
+| annotation_rxn | 76.3% |
 | annotation_gene | 46.7% |
 | annotation_sbo | 81.8% |
 
@@ -23,15 +23,15 @@ Skipped (slow) tests: test_stoichiometric_consistency, test_unconserved_metaboli
 
 | Section | Test | Score |
 | --- | --- | ---: |
-| Consistency | Mass Balance | 99.3% |
-| Consistency | Charge Balance | 98.2% |
+| Consistency | Mass Balance | 99.4% |
+| Consistency | Charge Balance | 98.8% |
 | Consistency | Metabolite Connectivity | 100.0% |
 | Annotation - Metabolites | Presence of Metabolite Annotation | 100.0% |
-| Annotation - Metabolites | Metabolite Annotations Per Database | 47.4% |
-| Annotation - Metabolites | Metabolite Annotation Conformity Per Database | 63.3% |
+| Annotation - Metabolites | Metabolite Annotations Per Database | 47.1% |
+| Annotation - Metabolites | Metabolite Annotation Conformity Per Database | 63.6% |
 | Annotation - Metabolites | Uniform Metabolite Identifier Namespace | 100.0% |
 | Annotation - Reactions | Presence of Reaction Annotation | 100.0% |
-| Annotation - Reactions | Reaction Annotations Per Database | 27.8% |
+| Annotation - Reactions | Reaction Annotations Per Database | 27.5% |
 | Annotation - Reactions | Reaction Annotation Conformity Per Database | 77.8% |
 | Annotation - Reactions | Uniform Reaction Identifier Namespace | 100.0% |
 | Annotation - Genes | Presence of Gene Annotation | 100.0% |
@@ -51,17 +51,18 @@ Skipped (slow) tests: test_stoichiometric_consistency, test_unconserved_metaboli
 
 Mode: full suite.
 
-Model version: 6b8d82b4f7c2.
+Model version: 4acfca926b07.
+Run: pull request #1198, 2026-12-14.
 
-**Total score: 64.9%**
+**Total score: 65.0%**
 
 ### Section scores
 
 | Section | Score |
 | --- | ---: |
-| consistency | 45.2% |
+| consistency | 45.5% |
 | annotation_met | 77.7% |
-| annotation_rxn | 76.4% |
+| annotation_rxn | 76.3% |
 | annotation_gene | 46.7% |
 | annotation_sbo | 81.8% |
 
@@ -70,16 +71,16 @@ Model version: 6b8d82b4f7c2.
 | Section | Test | Score |
 | --- | --- | ---: |
 | Consistency | Stoichiometric Consistency | 0.0% |
-| Consistency | Mass Balance | 99.3% |
-| Consistency | Charge Balance | 98.2% |
+| Consistency | Mass Balance | 99.4% |
+| Consistency | Charge Balance | 98.8% |
 | Consistency | Metabolite Connectivity | 100.0% |
-| Consistency | Unbounded Flux In Default Medium | 19.0% |
+| Consistency | Unbounded Flux In Default Medium | 20.1% |
 | Annotation - Metabolites | Presence of Metabolite Annotation | 100.0% |
-| Annotation - Metabolites | Metabolite Annotations Per Database | 47.4% |
-| Annotation - Metabolites | Metabolite Annotation Conformity Per Database | 63.3% |
+| Annotation - Metabolites | Metabolite Annotations Per Database | 47.1% |
+| Annotation - Metabolites | Metabolite Annotation Conformity Per Database | 63.6% |
 | Annotation - Metabolites | Uniform Metabolite Identifier Namespace | 100.0% |
 | Annotation - Reactions | Presence of Reaction Annotation | 100.0% |
-| Annotation - Reactions | Reaction Annotations Per Database | 27.8% |
+| Annotation - Reactions | Reaction Annotations Per Database | 27.5% |
 | Annotation - Reactions | Reaction Annotation Conformity Per Database | 77.8% |
 | Annotation - Reactions | Uniform Reaction Identifier Namespace | 100.0% |
 | Annotation - Genes | Presence of Gene Annotation | 100.0% |
