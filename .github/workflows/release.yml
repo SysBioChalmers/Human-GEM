@@ -4,9 +4,11 @@ name: Release
 # model exports with code/io/increaseHumanGEMVersion.py, and opens the release
 # pull request into main for a human to approve. The release notes are written
 # in the description of that pull request, and a check keeps it from being merged
-# without them. On merge, tags the release, publishes it on GitHub with the notes
-# as its text, closes the issues labelled `fixed in develop` whose fix it
-# contains, and opens the sync-back pull request into develop.
+# without them; another keeps it from being merged while a version stamp
+# disagrees with version.txt. On merge, tags the release, publishes it on
+# GitHub with the notes as its text, closes the issues labelled `fixed in
+# develop` whose fix it contains, and opens the sync-back pull request into
+# develop.
 #
 # The release pull request is checked by model-qc.yml, which runs on every pull
 # request, so the model quality report appears on it without extra wiring here.
@@ -124,12 +126,26 @@ jobs:
       # release/X.Y.Z is not protected, so the default token can push to it
       # directly. Everything into main or develop still goes through a
       # reviewed pull request.
+      #
+      # Commits what the build changed rather than a list kept here: the
+      # release-only files, which develop does not track, and every tracked file
+      # the build rewrote. A list here once fell behind the script: 2.2.0 was
+      # stamped by the script on develop but committed by the 2.1.1 copy of this
+      # workflow on main, which left out pyproject.toml, human_gem/__init__.py and
+      # citation.cff. A file the build creates outside RELEASE_ONLY_FILES stops
+      # the release here instead of being left out.
       - name: Commit
         run: |
           git config user.name "human-gem-bot"
           git config user.email "human-gem-bot@users.noreply.github.com"
-          git add $RELEASE_ONLY_FILES model/Human-GEM.yml README.md \
-            pyproject.toml human_gem/__init__.py citation.cff
+          git add $RELEASE_ONLY_FILES
+          git add -u
+          untracked=$(git ls-files --others --exclude-standard)
+          if [ -n "$untracked" ]; then
+            echo "::error::The build created files outside RELEASE_ONLY_FILES; add them there or stop creating them:"
+            printf '%s\n' "$untracked"
+            exit 1
+          fi
           git commit -m "chore: version ${{ github.event.inputs.version }}"
           git push
 
@@ -189,6 +205,31 @@ jobs:
             echo "::error::Write the release notes in the description of this pull request; they become the text of the GitHub release."
             exit 1
           fi
+
+  # --- Keep the release pull request from merging with a stale version ----
+
+  # A pull_request run takes this workflow and increaseHumanGEMVersion.py from the
+  # pull request itself, so this check is current on the next release pull
+  # request, unlike the dispatch and push jobs, which run as main has them.
+  check-stamps:
+    if: >-
+      github.event_name == 'pull_request' &&
+      startsWith(github.event.pull_request.head.ref, 'release/')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+
+      # increaseHumanGEMVersion.py imports cobra and raven-toolbox at the top.
+      - name: Install dependencies
+        run: pip install -r code/test/requirements.txt
+
+      - name: Check that every version stamp agrees with version.txt
+        run: python code/io/increaseHumanGEMVersion.py check-stamps
 
   # --- On merge: tag, release, sync back ---------------------------------
 
