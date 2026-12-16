@@ -14,5 +14,5 @@ from __future__ import annotations
 
 from .io import load_model
 
-__version__ = "2.1.1"
+__version__ = "2.2.0"
 __all__ = ["load_model"]

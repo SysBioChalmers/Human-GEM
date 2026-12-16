@@ -21,10 +21,15 @@ released version, so the release workflow fails before it creates a branch rathe
 partway through the build. The release notes are not a file: they are written in the
 release pull request and published as the text of the GitHub release.
 
+``check-stamps`` errors unless every stamp carries the version in ``version.txt`` and
+the date in the model metadata, as ``build`` writes them. The release pull request runs
+it, so a release whose commit left out a stamped file cannot be merged.
+
 Usage:
     python code/io/increaseHumanGEMVersion.py validate --version 2.1.0
     python code/io/increaseHumanGEMVersion.py build --version 2.1.0
     python code/io/increaseHumanGEMVersion.py export   # regenerate exports only
+    python code/io/increaseHumanGEMVersion.py check-stamps
 """
 from __future__ import annotations
 
@@ -169,6 +174,55 @@ def stamp_version_files(version: str, date: str, root: Path = REPO_ROOT) -> None
         path.write_text(text, encoding="utf-8")
 
 
+def _model_metadata(root: Path = REPO_ROOT) -> tuple[str | None, str | None]:
+    """Version and date in the metaData block that opens ``model/Human-GEM.yml``.
+
+    Reads only the lines before the metabolites, so the large model is not parsed.
+    """
+    version = date = None
+    with open(root / "model" / "Human-GEM.yml", encoding="utf-8") as handle:
+        for line in handle:
+            if line.startswith("- metabolites"):
+                break
+            match = re.match(r'^\s+- (version|date): "?([^"\n]*)"?\s*$', line)
+            if match and match.group(1) == "version":
+                version = match.group(2)
+            elif match:
+                date = match.group(2)
+    return version, date
+
+
+def check_version_stamps(root: Path = REPO_ROOT) -> list[str]:
+    """What keeps the release from carrying one version; empty when nothing does.
+
+    The version is the one in ``version.txt`` and the date the one in the model
+    metadata. The model metadata must carry that version, and every line of
+    :data:`VERSION_STAMPS` must read what :func:`stamp_version_files` writes for them.
+    """
+    if not (root / "version.txt").is_file():
+        return ["version.txt not found"]
+    version = (root / "version.txt").read_text(encoding="utf-8").strip()
+    model_version, date = _model_metadata(root)
+    problems = []
+    if model_version != version:
+        problems.append(f"model/Human-GEM.yml: metaData version is {model_version}, "
+                        f"version.txt says {version}")
+    if not date:
+        problems.append("model/Human-GEM.yml: metaData has no date")
+    for relpath, stamps in VERSION_STAMPS.items():
+        path = root / relpath
+        if not path.is_file():
+            problems.append(f"{relpath} not found")
+            continue
+        text = path.read_text(encoding="utf-8")
+        for pattern, template in stamps:
+            found = re.findall(pattern, text)
+            expected = template.format(version=version, date=date)
+            if found != [expected]:
+                problems.append(f"{relpath}: found {found}, expected {expected!r}")
+    return problems
+
+
 def _update_readme(model: cobra.Model) -> None:
     readme = REPO_ROOT / "README.md"
     content = readme.read_text(encoding="utf-8")
@@ -235,6 +289,17 @@ def cmd_export(_args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_check_stamps(_args: argparse.Namespace) -> int:
+    """Check that every version stamp agrees with version.txt. No side effects."""
+    problems = check_version_stamps()
+    for problem in problems:
+        print(problem, file=sys.stderr)
+    if problems:
+        return 1
+    print(f"Every version stamp reads {VERSION_TXT.read_text(encoding='utf-8').strip()}.")
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
         description="Bump the Human-GEM version and regenerate the model exports.",
@@ -252,6 +317,9 @@ def main(argv: list[str] | None = None) -> int:
 
     p = sub.add_parser("export", help="regenerate the model exports only")
     p.set_defaults(func=cmd_export)
+
+    p = sub.add_parser("check-stamps", help="check that every version stamp agrees with version.txt")
+    p.set_defaults(func=cmd_check_stamps)
 
     args = parser.parse_args(argv)
     return args.func(args)
