@@ -7,7 +7,7 @@ _Rows marked **(gate)** block the merge; every other row is a non-blocking repor
 
 #### Loading and growth
 
-| Check | Result | &Delta; vs `develop` | |
+| Check | Result | &Delta; vs `main` | |
 | --- | ---: | ---: | :---: |
 | [Duplicate `!!omap` keys](README.md#duplicate-omap-keys) **(gate)** | 0 | 0 | :white_check_mark: |
 | [Growth (biomass producible)](README.md#growth-biomass-producible) **(gate)** | 1.9 | 0 | :white_check_mark: |
@@ -16,31 +16,31 @@ _Rows marked **(gate)** block the merge; every other row is a non-blocking repor
 
 _The alarm and the warning flag only directions that the estimated ΔG'm makes very unlikely; the alarm also flags a reaction that can release O2. Most reactions have no ΔG estimate, so a reaction without an alarm or warning is not shown to have the right direction._
 
-| Check | Result | &Delta; vs `develop` | |
+| Check | Result | &Delta; vs `main` | |
 | --- | ---: | ---: | :---: |
-| [Reaction directions: alarm](README.md#reaction-directions-alarm) **(gate)** | 0 | 0 | :white_check_mark: |
-| [Reaction directions: warning](README.md#reaction-directions-warning) | [70](qc_reversibility.csv) | 0 | :warning: |
-| [Outdated ΔG estimates](README.md#outdated-δg-estimates) | 0 | 0 | :white_check_mark: |
+| [Reaction directions: alarm](README.md#reaction-directions-alarm) **(gate)** | 0 | new | :white_check_mark: |
+| [Reaction directions: warning](README.md#reaction-directions-warning) | [70](qc_reversibility.csv) | new | :warning: |
+| [Outdated ΔG estimates](README.md#outdated-δg-estimates) | 0 | new | :white_check_mark: |
 
 #### Mass and charge
 
-| Check | Result | &Delta; vs `develop` | |
+| Check | Result | &Delta; vs `main` | |
 | --- | ---: | ---: | :---: |
 | [Metabolites missing formula](README.md#metabolites-missing-formula) | 0 | 0 | :white_check_mark: |
 | [Metabolites missing charge](README.md#metabolites-missing-charge) | 0 | 0 | :white_check_mark: |
-| [Mass-imbalanced reactions](README.md#mass-imbalanced-reactions) | 0 | 0 | :white_check_mark: |
-| [Charge-imbalanced reactions](README.md#charge-imbalanced-reactions) | [87](balance_results.csv) | 0 | :warning: |
-| [Structure vs formula/charge inconsistencies](README.md#structure-vs-formulacharge-inconsistencies) | [48](qc_structure_consistency.csv) | 0 | :warning: |
+| [Mass-imbalanced reactions](README.md#mass-imbalanced-reactions) | 0 | -69 | :sparkles: |
+| [Charge-imbalanced reactions](README.md#charge-imbalanced-reactions) | [87](balance_results.csv) | -85 | :sparkles: |
+| [Structure vs formula/charge inconsistencies](README.md#structure-vs-formulacharge-inconsistencies) | [48](qc_structure_consistency.csv) | -9 | :sparkles: |
 
 #### Network structure
 
-| Check | Result | &Delta; vs `develop` | |
+| Check | Result | &Delta; vs `main` | |
 | --- | ---: | ---: | :---: |
 | [Reactions with no metabolites](README.md#reactions-with-no-metabolites) | 0 | 0 | :white_check_mark: |
 | [Exact-duplicate reaction groups](README.md#exact-duplicate-reaction-groups) | 0 | 0 | :white_check_mark: |
-| [Reactions flagged as MACAW duplicates](README.md#reactions-flagged-as-macaw-duplicates) | [338](macaw_results.tsv) | 0 | :warning: |
-| [Twin reactions with a missing or conflicting EC number](README.md#twin-reactions-with-a-missing-or-conflicting-ec-number) | 0 | 0 | :white_check_mark: |
-| [Reactions flagged by MACAW dead-end test](README.md#reactions-flagged-by-macaw-dead-end-test) | [1382](macaw_results.tsv) | 0 | :warning: |
+| [Reactions flagged as MACAW duplicates](README.md#reactions-flagged-as-macaw-duplicates) | [338](macaw_results.tsv) | -2 | :sparkles: |
+| [Twin reactions with a missing or conflicting EC number](README.md#twin-reactions-with-a-missing-or-conflicting-ec-number) | 0 | new | :white_check_mark: |
+| [Reactions flagged by MACAW dead-end test](README.md#reactions-flagged-by-macaw-dead-end-test) | [1382](macaw_results.tsv) | +271 | :x: |
 | [Reactions split across compartments](README.md#reactions-split-across-compartments) | [26](qc_split_compartments.csv) | 0 | :warning: |
 | [Reaction bound / GPR issues](README.md#reaction-bound--gpr-issues) | 0 | 0 | :white_check_mark: |
 | [Unused metabolites](README.md#unused-metabolites) | 0 | 0 | :white_check_mark: |
@@ -48,7 +48,7 @@ _The alarm and the warning flag only directions that the estimated ΔG'm makes v
 
 #### Identifiers and annotation
 
-| Check | Result | &Delta; vs `develop` | |
+| Check | Result | &Delta; vs `main` | |
 | --- | ---: | ---: | :---: |
 | [Model / annotation-table inconsistencies](README.md#model--annotation-table-inconsistencies) | 0 | 0 | :white_check_mark: |
 | [Removed reactions or metabolites not deprecated](README.md#removed-reactions-or-metabolites-not-deprecated) | 0 | 0 | :white_check_mark: |
@@ -71,13 +71,13 @@ _The alarm and the warning flag only directions that the estimated ΔG'm makes v
 
 ### [MEMOTE](README.md#memote)
 
-**Total score: 63.9%** (core subset) &nbsp; 0
+**Total score: 63.9%** (core subset) &nbsp; +0.1 :white_check_mark:
 
 | Section | Score | &Delta; vs base |
 | --- | ---: | ---: |
-| consistency | 42.6% | 0 |
+| consistency | 42.6% | +0.1 :white_check_mark: |
 | annotation_met | 77.7% | 0 |
-| annotation_rxn | 76.3% | 0 |
+| annotation_rxn | 76.3% | -0.1 :warning: |
 | annotation_gene | 46.7% | 0 |
 | annotation_sbo | 81.8% | 0 |
 
@@ -111,7 +111,7 @@ _The alarm and the warning flag only directions that the estimated ΔG'm makes v
 
 </details>
 
-_Full suite: 64.9%, from an earlier model version; comment_ `/run memote` _to update it._
+**Full suite: 65.0%** &nbsp; +0.1 :white_check_mark: &middot; _for this model version._
 
 _The total above is the fast core subset, run on every push. Comment_ `/run memote` _to run the full suite on this pull request; the summary shows it while the model is unchanged._
 
