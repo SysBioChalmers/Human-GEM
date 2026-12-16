@@ -7,7 +7,7 @@ _Rows marked **(gate)** block the merge; every other row is a non-blocking repor
 
 #### Loading and growth
 
-| Check | Result | &Delta; vs `main` | |
+| Check | Result | &Delta; vs `develop` | |
 | --- | ---: | ---: | :---: |
 | [Duplicate `!!omap` keys](README.md#duplicate-omap-keys) **(gate)** | 0 | 0 | :white_check_mark: |
 | [Growth (biomass producible)](README.md#growth-biomass-producible) **(gate)** | 1.9 | 0 | :white_check_mark: |
@@ -16,7 +16,7 @@ _Rows marked **(gate)** block the merge; every other row is a non-blocking repor
 
 _The alarm and the warning flag only directions that the estimated ΔG'm makes very unlikely; the alarm also flags a reaction that can release O2. Most reactions have no ΔG estimate, so a reaction without an alarm or warning is not shown to have the right direction._
 
-| Check | Result | &Delta; vs `main` | |
+| Check | Result | &Delta; vs `develop` | |
 | --- | ---: | ---: | :---: |
 | [Reaction directions: alarm](README.md#reaction-directions-alarm) **(gate)** | 0 | 0 | :white_check_mark: |
 | [Reaction directions: warning](README.md#reaction-directions-warning) | [70](qc_reversibility.csv) | 0 | :warning: |
@@ -24,7 +24,7 @@ _The alarm and the warning flag only directions that the estimated ΔG'm makes v
 
 #### Mass and charge
 
-| Check | Result | &Delta; vs `main` | |
+| Check | Result | &Delta; vs `develop` | |
 | --- | ---: | ---: | :---: |
 | [Metabolites missing formula](README.md#metabolites-missing-formula) | 0 | 0 | :white_check_mark: |
 | [Metabolites missing charge](README.md#metabolites-missing-charge) | 0 | 0 | :white_check_mark: |
@@ -34,7 +34,7 @@ _The alarm and the warning flag only directions that the estimated ΔG'm makes v
 
 #### Network structure
 
-| Check | Result | &Delta; vs `main` | |
+| Check | Result | &Delta; vs `develop` | |
 | --- | ---: | ---: | :---: |
 | [Reactions with no metabolites](README.md#reactions-with-no-metabolites) | 0 | 0 | :white_check_mark: |
 | [Exact-duplicate reaction groups](README.md#exact-duplicate-reaction-groups) | 0 | 0 | :white_check_mark: |
@@ -48,7 +48,7 @@ _The alarm and the warning flag only directions that the estimated ΔG'm makes v
 
 #### Identifiers and annotation
 
-| Check | Result | &Delta; vs `main` | |
+| Check | Result | &Delta; vs `develop` | |
 | --- | ---: | ---: | :---: |
 | [Model / annotation-table inconsistencies](README.md#model--annotation-table-inconsistencies) | 0 | 0 | :white_check_mark: |
 | [Removed reactions or metabolites not deprecated](README.md#removed-reactions-or-metabolites-not-deprecated) | 0 | 0 | :white_check_mark: |
@@ -111,7 +111,7 @@ _The alarm and the warning flag only directions that the estimated ΔG'm makes v
 
 </details>
 
-**Full suite: 65.0%** &nbsp; 0 &middot; _for this model version._
+_Full suite: 65.0%, from an earlier model version; comment_ `/run memote` _to update it._
 
 _The total above is the fast core subset, run on every push. Comment_ `/run memote` _to run the full suite on this pull request; the summary shows it while the model is unchanged._
 
