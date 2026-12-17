@@ -270042,6 +270042,27 @@
     - rxnFrom: HumanGEM
     - confidence_score: 0.0
     - notes: The aldolase step (SHMT1) is in the cytosol; the carrier is not known.
+  - !!omap
+    - id: MAR20237
+    - name: NADPH oxidase (superoxide, plasma membrane)
+    - metabolites: !!omap
+      - MAM02039c: 1.0
+      - MAM02554c: 1.0
+      - MAM02555c: -1.0
+      - MAM02630e: -2.0
+      - MAM02631e: 2.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: (ENSG00000007952 and ENSG00000051523 and ENSG00000196408 and ENSG00000188747) or (ENSG00000165168 and ENSG00000051523 and ENSG00000158517 and ENSG00000116701)
+    - subsystem:
+      - ROS detoxification
+    - annotation: !!omap
+      - ec-code:
+        - 1.6.3.-
+    - references: doi:10.1074/jbc.M501882200;doi:10.1074/jbc.M513665200;doi:10.1074/jbc.M305968200;doi:10.1016/j.coi.2019.05.006
+    - rxnFrom: HumanGEM
+    - confidence_score: 0.0
+    - notes: Complexes of NOX1 (with CYBA, NOXO1 and NOXA1) and NOX2 (CYBB, with CYBA, NCF1 and NCF2) at the plasma membrane, releasing superoxide outside the cell. NOX3, NOX4, NOX5 and DUOX1/2 are not represented by this reaction.
 - genes:
   - !!omap
     - id: ENSG00000000419
@@ -270184,6 +270205,9 @@
   - !!omap
     - id: ENSG00000007944
     - name: MYLIP
+  - !!omap
+    - id: ENSG00000007952
+    - name: NOX1
   - !!omap
     - id: ENSG00000008130
     - name: NADK
@@ -270469,6 +270493,9 @@
   - !!omap
     - id: ENSG00000051382
     - name: PIK3CB
+  - !!omap
+    - id: ENSG00000051523
+    - name: CYBA
   - !!omap
     - id: ENSG00000052802
     - name: MSMO1
@@ -272656,6 +272683,9 @@
   - !!omap
     - id: ENSG00000116649
     - name: SRM
+  - !!omap
+    - id: ENSG00000116701
+    - name: NCF2
   - !!omap
     - id: ENSG00000116704
     - name: SLC35D1
@@ -275318,6 +275348,9 @@
     - id: ENSG00000158516
     - name: CPA2
   - !!omap
+    - id: ENSG00000158517
+    - name: NCF1
+  - !!omap
     - id: ENSG00000158525
     - name: CPA5
   - !!omap
@@ -275905,6 +275938,9 @@
   - !!omap
     - id: ENSG00000165140
     - name: FBP1
+  - !!omap
+    - id: ENSG00000165168
+    - name: CYBB
   - !!omap
     - id: ENSG00000165195
     - name: PIGA
@@ -277607,6 +277643,9 @@
     - id: ENSG00000188706
     - name: ZDHHC9
   - !!omap
+    - id: ENSG00000188747
+    - name: NOXA1
+  - !!omap
     - id: ENSG00000188784
     - name: PLA2G2E
   - !!omap
@@ -277660,6 +277699,9 @@
   - !!omap
     - id: ENSG00000196371
     - name: FUT4
+  - !!omap
+    - id: ENSG00000196408
+    - name: NOXO1
   - !!omap
     - id: ENSG00000196433
     - name: ASMT
