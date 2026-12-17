@@ -28,6 +28,7 @@ _The alarm and the warning flag only directions that the estimated ΔG'm makes v
 | --- | ---: | ---: | :---: |
 | [Metabolites missing formula](README.md#metabolites-missing-formula) | 0 | 0 | :white_check_mark: |
 | [Metabolites missing charge](README.md#metabolites-missing-charge) | 0 | 0 | :white_check_mark: |
+| [Formula or charge differs across compartments](README.md#formula-or-charge-differs-across-compartments) | [1](qc_cross_compartment_formulas.csv) | new | :warning: |
 | [Mass-imbalanced reactions](README.md#mass-imbalanced-reactions) | 0 | 0 | :white_check_mark: |
 | [Charge-imbalanced reactions](README.md#charge-imbalanced-reactions) | [87](balance_results.csv) | 0 | :warning: |
 | [Structure vs formula/charge inconsistencies](README.md#structure-vs-formulacharge-inconsistencies) | [48](qc_structure_consistency.csv) | 0 | :warning: |

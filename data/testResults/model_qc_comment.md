@@ -1,16 +1,17 @@
 ## Model quality report
 
-:warning: **6** pre-existing finding(s), no regressions vs `develop`. Non-blocking. Gates: duplicate keys **0** :white_check_mark:, growth **1.9** :white_check_mark:, direction alarms **0** :white_check_mark:.
+:warning: **7** pre-existing finding(s), no regressions vs `develop`. Non-blocking. Gates: duplicate keys **0** :white_check_mark:, growth **1.9** :white_check_mark:, direction alarms **0** :white_check_mark:.
 
 | Section | Status |
 | --- | --- |
-| Model &amp; network checks (24) | :warning: **6** pre-existing |
+| Model &amp; network checks (25) | :warning: **7** pre-existing |
 | Model file &amp; metabolic tasks (8) | :white_check_mark: all pass |
 | MEMOTE | :white_check_mark: **63.9%** (core subset) |
 | Full report | [model_qc_summary.md](model_qc_summary.md) |
 
 **Pre-existing:**
 - Reaction directions: warning: [**70**](qc_reversibility.csv)
+- Formula or charge differs across compartments: [**1**](qc_cross_compartment_formulas.csv)
 - Charge-imbalanced reactions: [**87**](balance_results.csv)
 - Structure vs formula/charge inconsistencies: [**48**](qc_structure_consistency.csv)
 - Reactions flagged as MACAW duplicates: [**338**](macaw_results.tsv)
