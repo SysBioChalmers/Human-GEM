@@ -23,6 +23,7 @@ Checks split into two kinds:
       - the model and its annotation tables (reactions.tsv / metabolites.tsv /
         genes.tsv) disagree, or a deprecated identifier is used;
       - metabolites missing a formula or a charge;
+      - metabolites whose formula or charge differs between their compartments;
       - reaction bound / GPR sanity;
       - exact-duplicate reactions (same stoichiometry);
       - twin reactions (the same chemistry, in one compartment or in several)
@@ -68,6 +69,7 @@ REACTION_SANITY_CSV = f"{RESULTS}/qc_reaction_sanity.csv"
 DEPRECATION_COMPLETENESS_CSV = f"{RESULTS}/qc_deprecation_completeness.csv"
 NAME_CONSISTENCY_CSV = f"{RESULTS}/qc_name_consistency.csv"
 RESERVED_ID_CSV = f"{RESULTS}/qc_reserved_identifiers.csv"
+CROSS_COMPARTMENT_CSV = f"{RESULTS}/qc_cross_compartment_formulas.csv"
 # Growth value goes into the shared qc_status.tsv (via qcStatus); only the
 # variable-length list of blocking precursors keeps its own CSV.
 GROWTH_BLOCKERS_CSV = f"{RESULTS}/qc_growth_blockers.csv"
@@ -480,6 +482,35 @@ def check_metabolite_completeness(model: cobra.Model) -> tuple[int, int]:
 
 
 # --------------------------------------------------------------------------- #
+# Report: formula or charge that differs between a metabolite's compartments
+# --------------------------------------------------------------------------- #
+def check_cross_compartment_formulas(model: cobra.Model) -> int:
+    """Metabolites whose copies in different compartments have different formulas or charges.
+
+    The copies of one metabolite (the same base identifier with another compartment
+    letter) are the same compound, so their formula and charge should agree. A
+    difference usually comes from balancing one reaction by changing the formula of a
+    metabolite in that reaction's compartment only. Writes one row per base identifier
+    and differing field, and returns the number of rows.
+    """
+    by_base: dict[str, list[cobra.Metabolite]] = defaultdict(list)
+    for met in model.metabolites:
+        base = met.id[:-1] if met.id[-1:].isalpha() else met.id
+        by_base[base].append(met)
+    rows = []
+    for base, mets in sorted(by_base.items()):
+        if len(mets) < 2:
+            continue
+        for field, value in (("formula", lambda m: (m.formula or "").strip()),
+                             ("charge", lambda m: m.charge)):
+            if len({value(m) for m in mets}) > 1:
+                values = "; ".join(f"{value(m)} ({m.id})" for m in sorted(mets, key=lambda m: m.id))
+                rows.append((base, field, values))
+    _write_csv(CROSS_COMPARTMENT_CSV, ["metabolite", "field", "values"], rows)
+    return len(rows)
+
+
+# --------------------------------------------------------------------------- #
 # Report: reaction bound / GPR sanity
 # --------------------------------------------------------------------------- #
 def _closing(tokens: list[str], start: int) -> int:
@@ -779,6 +810,10 @@ def main() -> int:
 
     # Reports (never fail the build)
     n_formula, n_charge = check_metabolite_completeness(model)
+    n_cross_compartment = check_cross_compartment_formulas(model)
+    if n_cross_compartment:
+        print(f"::warning::{n_cross_compartment} formula or charge difference(s) between the compartments "
+              f"of a metabolite; see {CROSS_COMPARTMENT_CSV}.")
     n_reaction_issues = check_reaction_sanity(model)
     n_dup_rxn = check_duplicate_reactions(model)
     n_twins = check_twin_reactions(model)
@@ -791,6 +826,7 @@ def main() -> int:
 
     print(f"Metabolites missing a formula: {n_formula}")
     print(f"Metabolites missing a charge: {n_charge}")
+    print(f"Formula or charge differences across compartments: {n_cross_compartment}")
     print(f"Reactions with bound/GPR issues: {n_reaction_issues}")
     print(f"Naming issues (missing or inconsistent): {len(name_issues)}")
     print(f"Exact-duplicate reaction groups: {n_dup_rxn}")

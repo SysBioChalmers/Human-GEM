@@ -1,6 +1,7 @@
 """qcModelChecks: name consistency (missing names, names that disagree by compartment, reaction
-names that name a metabolite the reaction does not contain), identifier format, the growth medium
-and twin reactions with a missing or conflicting EC number."""
+names that name a metabolite the reaction does not contain), identifier format, the growth medium,
+twin reactions with a missing or conflicting EC number, and formulas or charges that differ between
+the compartments of a metabolite."""
 
 import cobra
 import pytest
@@ -303,3 +304,38 @@ def test_a_deprecated_identifier_in_the_animal_block_fails(reserved_tables):
     reserved_tables["DEPRECATED_RXN_TSV"].write_text("rxns\nMAR17000\n", encoding="utf-8")
     rows = qcModelChecks.check_reserved_identifiers(_model([("MAM00001c", "pyruvate")]))
     assert rows == [("reaction", "MAR17000", str(reserved_tables["DEPRECATED_RXN_TSV"]))]
+
+
+@pytest.fixture
+def cross_compartment_csv(tmp_path, monkeypatch):
+    path = tmp_path / "qc_cross_compartment_formulas.csv"
+    monkeypatch.setattr(qcModelChecks, "CROSS_COMPARTMENT_CSV", str(path))
+    return path
+
+
+def _copies(*mets):
+    """A one-reaction model holding the given (id, formula, charge) metabolites."""
+    model = cobra.Model("test")
+    reaction = cobra.Reaction("MAR00001")
+    reaction.add_metabolites({cobra.Metabolite(mid, formula=formula, charge=charge, compartment=mid[-1]): 1.0
+                              for mid, formula, charge in mets})
+    model.add_reactions([reaction])
+    return model
+
+
+def test_cross_compartment_copies_that_agree_produce_no_rows(cross_compartment_csv):
+    model = _copies(("MAM00001c", "C3H3O3", -1), ("MAM00001m", "C3H3O3", -1), ("MAM00002c", "H2O", 0))
+    assert qcModelChecks.check_cross_compartment_formulas(model) == 0
+
+
+def test_cross_compartment_formula_difference_is_reported(cross_compartment_csv):
+    model = _copies(("MAM01657c", "C100H161O7P2", -3), ("MAM01657r", "C40H65O7P2", -3))
+    assert qcModelChecks.check_cross_compartment_formulas(model) == 1
+    rows = cross_compartment_csv.read_text().splitlines()
+    assert rows[1] == "MAM01657,formula,C100H161O7P2 (MAM01657c); C40H65O7P2 (MAM01657r)"
+
+
+def test_cross_compartment_charge_difference_is_reported(cross_compartment_csv):
+    model = _copies(("MAM00001c", "C3H3O3", -1), ("MAM00001m", "C3H3O3", 0))
+    assert qcModelChecks.check_cross_compartment_formulas(model) == 1
+    assert ",charge," in cross_compartment_csv.read_text().splitlines()[1]
