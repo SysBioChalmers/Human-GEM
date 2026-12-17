@@ -66,6 +66,9 @@ Metabolites with no chemical formula. They are silently skipped by the mass-bala
 #### Metabolites missing charge
 Metabolites with no charge, for the same reason as the formula check.
 
+#### Formula or charge differs across compartments
+From `qcModelChecks.py`. Metabolites whose copies in different compartments (the same base identifier with another compartment letter) have different formulas or charges. The copies are the same compound, so a difference is usually left behind when one reaction was balanced by changing the formula of its own compartment's copy instead of the stoichiometry. One row per metabolite and differing field, with the value of each copy. This is a report; only a rise in the count is flagged.
+
 #### Mass-imbalanced reactions
 Reactions whose elemental sums do not balance, from cobrapy's `check_mass_balance()`. Boundary reactions (exchange/demand/sink), biomass and the lumped pseudo-reactions are excluded, since an elemental balance is not defined for them: a lumped pseudo-reaction stands for a whole class of species at once, so its coefficients are an average over that class rather than a stoichiometry.
 
