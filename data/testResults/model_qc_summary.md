@@ -31,7 +31,7 @@ _The alarm and the warning flag only directions that the estimated ΔG'm makes v
 | [Formula or charge differs across compartments](README.md#formula-or-charge-differs-across-compartments) | [1](qc_cross_compartment_formulas.csv) | new | :warning: |
 | [Mass-imbalanced reactions](README.md#mass-imbalanced-reactions) | 0 | 0 | :white_check_mark: |
 | [Charge-imbalanced reactions](README.md#charge-imbalanced-reactions) | [87](balance_results.csv) | 0 | :warning: |
-| [Structure vs formula/charge inconsistencies](README.md#structure-vs-formulacharge-inconsistencies) | [48](qc_structure_consistency.csv) | 0 | :warning: |
+| [Structure vs formula/charge inconsistencies](README.md#structure-vs-formulacharge-inconsistencies) | [47](qc_structure_consistency.csv) | -1 | :sparkles: |
 
 #### Network structure
 
@@ -41,7 +41,7 @@ _The alarm and the warning flag only directions that the estimated ΔG'm makes v
 | [Exact-duplicate reaction groups](README.md#exact-duplicate-reaction-groups) | 0 | 0 | :white_check_mark: |
 | [Reactions flagged as MACAW duplicates](README.md#reactions-flagged-as-macaw-duplicates) | [338](macaw_results.tsv) | 0 | :warning: |
 | [Twin reactions with a missing or conflicting EC number](README.md#twin-reactions-with-a-missing-or-conflicting-ec-number) | 0 | 0 | :white_check_mark: |
-| [Reactions flagged by MACAW dead-end test](README.md#reactions-flagged-by-macaw-dead-end-test) | [1382](macaw_results.tsv) | 0 | :warning: |
+| [Reactions flagged by MACAW dead-end test](README.md#reactions-flagged-by-macaw-dead-end-test) | [1386](macaw_results.tsv) | +4 | :x: |
 | [Reactions split across compartments](README.md#reactions-split-across-compartments) | [26](qc_split_compartments.csv) | 0 | :warning: |
 | [Reaction bound / GPR issues](README.md#reaction-bound--gpr-issues) | 0 | 0 | :white_check_mark: |
 | [Unused metabolites](README.md#unused-metabolites) | 0 | 0 | :white_check_mark: |
@@ -90,7 +90,7 @@ _The alarm and the warning flag only directions that the estimated ΔG'm makes v
 | Consistency | Charge Balance | 98.8% |
 | Consistency | Metabolite Connectivity | 100.0% |
 | Annotation - Metabolites | Presence of Metabolite Annotation | 100.0% |
-| Annotation - Metabolites | Metabolite Annotations Per Database | 47.1% |
+| Annotation - Metabolites | Metabolite Annotations Per Database | 47.0% |
 | Annotation - Metabolites | Metabolite Annotation Conformity Per Database | 63.6% |
 | Annotation - Metabolites | Uniform Metabolite Identifier Namespace | 100.0% |
 | Annotation - Reactions | Presence of Reaction Annotation | 100.0% |

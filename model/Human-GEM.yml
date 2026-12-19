@@ -13993,23 +13993,9 @@
     - formula: C16H23N5O15P2
     - metFrom: HMRdatabase
   - !!omap
-    - id: MAM01286e
-    - name: ADP-glucose
-    - compartment: e
-    - charge: -2.0
-    - formula: C16H23N5O15P2
-    - metFrom: HMRdatabase
-  - !!omap
     - id: MAM01287c
     - name: ADP-mannose
     - compartment: c
-    - charge: -2.0
-    - formula: C16H23N5O15P2
-    - metFrom: HMRdatabase
-  - !!omap
-    - id: MAM01287e
-    - name: ADP-mannose
-    - compartment: e
     - charge: -2.0
     - formula: C16H23N5O15P2
     - metFrom: HMRdatabase
@@ -14026,13 +14012,6 @@
     - compartment: e
     - charge: -2.0
     - formula: C15H21N5O14P2
-    - metFrom: HMRdatabase
-  - !!omap
-    - id: MAM01289c
-    - name: ADP-ribose-2-phosphate
-    - compartment: c
-    - charge: -4.0
-    - formula: C15H20N5O17P3
     - metFrom: HMRdatabase
   - !!omap
     - id: MAM01289e
@@ -19919,13 +19898,6 @@
     - formula: C10H11N4O13P3
     - metFrom: HMRdatabase
   - !!omap
-    - id: MAM01714e
-    - name: dITP
-    - compartment: e
-    - charge: -4.0
-    - formula: C10H11N4O13P3
-    - metFrom: HMRdatabase
-  - !!omap
     - id: MAM01715c
     - name: D-lactaldehyde
     - compartment: c
@@ -23092,13 +23064,6 @@
     - id: MAM01966c
     - name: glucose-1,6-bisphosphate
     - compartment: c
-    - charge: -4.0
-    - formula: C6H10O12P2
-    - metFrom: HMRdatabase
-  - !!omap
-    - id: MAM01966e
-    - name: glucose-1,6-bisphosphate
-    - compartment: e
     - charge: -4.0
     - formula: C6H10O12P2
     - metFrom: HMRdatabase
@@ -33650,13 +33615,6 @@
     - formula: C8H8NO6P
     - metFrom: HMRdatabase
   - !!omap
-    - id: MAM02814e
-    - name: pyridoxal-phosphate
-    - compartment: e
-    - charge: -2.0
-    - formula: C8H8NO6P
-    - metFrom: HMRdatabase
-  - !!omap
     - id: MAM02815c
     - name: pyridoxamine
     - compartment: c
@@ -37985,13 +37943,6 @@
     - id: MAM03154c
     - name: XTP
     - compartment: c
-    - charge: -4.0
-    - formula: C10H11N4O15P3
-    - metFrom: HMRdatabase
-  - !!omap
-    - id: MAM03154e
-    - name: XTP
-    - compartment: e
     - charge: -4.0
     - formula: C10H11N4O15P3
     - metFrom: HMRdatabase
@@ -44674,20 +44625,6 @@
     - formula: C7H3NO4
     - metFrom: Recon3D
   - !!omap
-    - id: MAM00674e
-    - name: 2-phospho-D-glycerate
-    - compartment: e
-    - charge: -3.0
-    - formula: C3H4O7P
-    - metFrom: Recon3D
-  - !!omap
-    - id: MAM02738e
-    - name: phosphocholine
-    - compartment: e
-    - charge: -1.0
-    - formula: C5H13NO4P
-    - metFrom: Recon3D
-  - !!omap
     - id: MAM02349e
     - name: L-cystathionine
     - compartment: e
@@ -44709,25 +44646,11 @@
     - formula: C4H9NO2
     - metFrom: Recon3D
   - !!omap
-    - id: MAM01798e
-    - name: ethanolamine-phosphate
-    - compartment: e
-    - charge: -1.0
-    - formula: C2H7NO4P
-    - metFrom: Recon3D
-  - !!omap
     - id: MAM01862e
     - name: fumarate
     - compartment: e
     - charge: -2.0
     - formula: C4H2O4
-    - metFrom: Recon3D
-  - !!omap
-    - id: MAM02912e
-    - name: sn-glycerol-3-PC
-    - compartment: e
-    - charge: 0.0
-    - formula: C8H20NO6P
     - metFrom: Recon3D
   - !!omap
     - id: MAM02183e
@@ -44751,13 +44674,6 @@
     - formula: C5H4N4O2
     - metFrom: Recon3D
   - !!omap
-    - id: MAM03150e
-    - name: xanthosine-5-phosphate
-    - compartment: e
-    - charge: -2.0
-    - formula: C10H11N4O9P
-    - metFrom: Recon3D
-  - !!omap
     - id: MAM03149e
     - name: xanthosine
     - compartment: e
@@ -44765,39 +44681,11 @@
     - formula: C10H12N4O6
     - metFrom: Recon3D
   - !!omap
-    - id: MAM00913e
-    - name: 3-phospho-D-glycerate
-    - compartment: e
-    - charge: -3.0
-    - formula: C3H4O7P
-    - metFrom: Recon3D
-  - !!omap
-    - id: MAM03109e
-    - name: UDP-glucuronate
-    - compartment: e
-    - charge: -3.0
-    - formula: C15H19N2O18P2
-    - metFrom: Recon3D
-  - !!omap
     - id: MAM02914e
     - name: sn-glycerol-3-phosphate
     - compartment: e
     - charge: -2.0
     - formula: C3H7O6P
-    - metFrom: Recon3D
-  - !!omap
-    - id: MAM02585e
-    - name: nicotinate ribonucleotide
-    - compartment: e
-    - charge: -2.0
-    - formula: C11H12NO9P
-    - metFrom: Recon3D
-  - !!omap
-    - id: MAM02660e
-    - name: orotidine-5-phosphate
-    - compartment: e
-    - charge: -3.0
-    - formula: C10H10N2O11P
     - metFrom: Recon3D
   - !!omap
     - id: MAM02133e
@@ -44868,13 +44756,6 @@
     - compartment: e
     - charge: 0.0
     - formula: C23H43NO4
-    - metFrom: Recon3D
-  - !!omap
-    - id: MAM01620e
-    - name: creatine-phosphate
-    - compartment: e
-    - charge: -2.0
-    - formula: C4H8N3O5P
     - metFrom: Recon3D
   - !!omap
     - id: MAM01580e
@@ -46856,13 +46737,6 @@
     - compartment: e
     - charge: -1.0
     - formula: C8H7O2
-    - metFrom: Recon3D
-  - !!omap
-    - id: MAM00916e
-    - name: 3-phosphoserine
-    - compartment: e
-    - charge: -2.0
-    - formula: C3H6NO6P
     - metFrom: Recon3D
   - !!omap
     - id: MAM02868c
@@ -139961,25 +139835,6 @@
     - rxnFrom: HMRdatabase
     - confidence_score: 0.0
   - !!omap
-    - id: MAR07627
-    - name: NADP+:nicotinate ADP-ribosyltransferase
-    - metabolites: !!omap
-      - MAM01289c: 1.0
-      - MAM02039c: 1.0
-      - MAM02040c: -1.0
-      - MAM02554c: -1.0
-      - MAM02583c: 1.0
-    - lower_bound: 0.0
-    - upper_bound: 1000.0
-    - gene_reaction_rule: ENSG00000004468
-    - subsystem:
-      - Nicotinate and nicotinamide metabolism
-    - annotation: !!omap
-      - ec-code:
-        - 3.2.2.5
-    - rxnFrom: HMRdatabase
-    - confidence_score: 0.0
-  - !!omap
     - id: MAR07676
     - name: S-Adenosyl-L-methionine:nicotinamide N-methyltransferase
     - metabolites: !!omap
@@ -157644,10 +157499,12 @@
     - metabolites: !!omap
       - MAM02930c: -1.0
       - MAM02930e: 1.0
-    - lower_bound: -1000.0
+    - lower_bound: 0.0
     - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000183018 or ENSG00000205639
     - subsystem:
       - Transport reactions
+    - references: doi:10.1096/fj.12-219618;doi:10.1172/JCI60746
     - rxnFrom: HMRdatabase
     - confidence_score: 0.0
   - !!omap
@@ -158076,19 +157933,6 @@
     - subsystem:
       - Transport reactions
     - references: PMID:14977409;PMID:4469603
-    - rxnFrom: HMRdatabase
-    - confidence_score: 0.0
-  - !!omap
-    - id: MAR04063
-    - name: transport of pyridoxal-phosphate (cytosol to extracellular)
-    - metabolites: !!omap
-      - MAM02814c: -1.0
-      - MAM02814e: 1.0
-    - lower_bound: -1000.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Transport reactions
-    - references: PMID:14977409
     - rxnFrom: HMRdatabase
     - confidence_score: 0.0
   - !!omap
@@ -158550,13 +158394,15 @@
     - metabolites: !!omap
       - MAM03130c: -1.0
       - MAM03130e: 1.0
-    - lower_bound: -1000.0
+    - lower_bound: 0.0
     - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000110218 or ENSG00000154122 or ENSG00000091262
     - subsystem:
       - Transport reactions
-    - references: PMID:179827;PMID:9305892
+    - references: PMID:9305892;doi:10.1038/nature09413;doi:10.1371/journal.pgen.1008884;doi:10.1073/pnas.1319582110
     - rxnFrom: HMRdatabase
     - confidence_score: 0.0
+    - notes: UTP release through PANX1 channels of apoptotic cells (Chekeni 2010); cells with ANKH or ABCC6 release nucleotides, UTP among them for ABCC6 (Jansen 2013) and indicated by raised UMP for ANKH (Szeri 2020). ABCC6 is not itself the carrier and the mechanism of ANKH is not known. Release only.
   - !!omap
     - id: MAR04948
     - name: transport of acetaldehyde (cytosol to extracellular)
@@ -158816,12 +158662,13 @@
       - MAM02923e: 1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: ENSG00000175003
+    - gene_reaction_rule: ENSG00000175003 or ENSG00000110218
     - subsystem:
       - Transport reactions
-    - references: PMID:1526979
+    - references: PMID:1526979;doi:10.1038/s41586-020-2121-3
     - rxnFrom: HMRdatabase
     - confidence_score: 0.0
+    - notes: The earlier rule names SLC22A1; in apoptotic cells spermidine is also released through PANX1 channels (Medina 2020).
   - !!omap
     - id: MAR04995
     - name: transport of citrulline (extracellular to cytosol) and ornithine (cytosol to extracellular)
@@ -159704,13 +159551,15 @@
     - metabolites: !!omap
       - MAM01371c: -1.0
       - MAM01371e: 1.0
-    - lower_bound: -1000.0
+    - lower_bound: 0.0
     - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000110218 or ENSG00000073150 or ENSG00000154122 or ENSG00000185933 or ENSG00000138172 or ENSG00000091262
     - subsystem:
       - Transport reactions
-    - references: PMID:10913128;PMID:11147574;PMID:11557556;PMID:12269403;PMID:14613890;PMID:15210701;PMID:15958381;PMID:17124168;PMID:179827;PMID:18697206;PMID:3031070;PMID:3244197;PMID:9305892
+    - references: PMID:10913128;PMID:11147574;PMID:11557556;PMID:12269403;PMID:14613890;PMID:15210701;PMID:15958381;PMID:17124168;PMID:18697206;PMID:3031070;PMID:3244197;PMID:9305892;doi:10.1038/nature09413;doi:10.1371/journal.pgen.1008884;doi:10.1002/jbmr.4528;doi:10.1038/nature11906;doi:10.1038/s41467-023-36861-x;doi:10.1126/sciadv.aba8105;doi:10.1073/pnas.1319582110
     - rxnFrom: HMRdatabase
     - confidence_score: 0.0
+    - notes: ATP release in the cell systems studied depends on PANX1, PANX2, ANKH, CALHM1, CALHM2 and ABCC6. ABCC6 does not carry nucleotides itself and induces their release by an unknown mechanism (Jansen 2013); the mechanism of ANKH is not known. Release only.
   - !!omap
     - id: MAR05305
     - name: transport of alanine (extracellular to cytosol)
@@ -174929,24 +174778,15 @@
     - metabolites: !!omap
       - MAM02552c: -1.0
       - MAM02552e: 1.0
-    - lower_bound: 0.0
+    - lower_bound: -1000.0
     - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000152661
     - subsystem:
       - Transport reactions
+    - references: doi:10.1089/scd.2010.0295;doi:10.1096/fj.00-0566fje
     - rxnFrom: HMRdatabase
     - confidence_score: 0.0
-  - !!omap
-    - id: MAR07781
-    - name: transport of ADP (cytosol to extracellular)
-    - metabolites: !!omap
-      - MAM01285c: -1.0
-      - MAM01285e: 1.0
-    - lower_bound: 0.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Transport reactions
-    - rxnFrom: HMRdatabase
-    - confidence_score: 0.0
+    - notes: Connexin 43 hemichannels carry NAD+ in both directions, driven by the gradient, in mouse fibroblasts and reconstituted vesicles; release was shown in human bone-marrow stem cells in calcium-free medium, which opens the hemichannels.
   - !!omap
     - id: MAR07787
     - name: transport of CTP (cytosol to extracellular)
@@ -174955,10 +174795,13 @@
       - MAM01623e: 1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000154122 or ENSG00000091262
     - subsystem:
       - Transport reactions
+    - references: doi:10.1371/journal.pgen.1008884;doi:10.1073/pnas.1319582110
     - rxnFrom: HMRdatabase
     - confidence_score: 0.0
+    - notes: CTP release was shown for cells with ABCC6 (Jansen 2013), which is not itself the carrier, and is indicated by a non-significant rise of CMP for ANKH (Szeri 2020); the mechanism of ANKH is not known. Release only.
   - !!omap
     - id: MAR07798
     - name: transport of CO (cytosol to extracellular)
@@ -174977,30 +174820,6 @@
     - metabolites: !!omap
       - MAM01797c: -1.0
       - MAM01797e: 1.0
-    - lower_bound: -1000.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Transport reactions
-    - rxnFrom: HMRdatabase
-    - confidence_score: 0.0
-  - !!omap
-    - id: MAR07898
-    - name: transport of ITP (cytosol to extracellular)
-    - metabolites: !!omap
-      - MAM02193c: -1.0
-      - MAM02193e: 1.0
-    - lower_bound: -1000.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Transport reactions
-    - rxnFrom: HMRdatabase
-    - confidence_score: 0.0
-  - !!omap
-    - id: MAR07900
-    - name: transport of dITP (cytosol to extracellular)
-    - metabolites: !!omap
-      - MAM01714c: -1.0
-      - MAM01714e: 1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
     - subsystem:
@@ -175827,10 +175646,12 @@
     - metabolites: !!omap
       - MAM02928c: -1.0
       - MAM02928e: 1.0
-    - lower_bound: -1000.0
+    - lower_bound: 0.0
     - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000183018
     - subsystem:
       - Transport reactions
+    - references: doi:10.1096/fj.12-219618
     - rxnFrom: HMRdatabase
     - confidence_score: 0.0
   - !!omap
@@ -177607,18 +177428,6 @@
     - rxnFrom: HMRdatabase
     - confidence_score: 0.0
   - !!omap
-    - id: MAR09173
-    - name: transport of XTP (cytosol to extracellular)
-    - metabolites: !!omap
-      - MAM03154c: -1.0
-      - MAM03154e: 1.0
-    - lower_bound: -1000.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Transport reactions
-    - rxnFrom: HMRdatabase
-    - confidence_score: 0.0
-  - !!omap
     - id: MAR09175
     - name: transport of itaconate (cytosol to extracellular)
     - metabolites: !!omap
@@ -177679,47 +177488,11 @@
     - rxnFrom: HMRdatabase
     - confidence_score: 0.0
   - !!omap
-    - id: MAR09183
-    - name: transport of ADP-glucose (cytosol to extracellular)
-    - metabolites: !!omap
-      - MAM01286c: -1.0
-      - MAM01286e: 1.0
-    - lower_bound: -1000.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Transport reactions
-    - rxnFrom: HMRdatabase
-    - confidence_score: 0.0
-  - !!omap
-    - id: MAR09184
-    - name: transport of ADP-mannose (cytosol to extracellular)
-    - metabolites: !!omap
-      - MAM01287c: -1.0
-      - MAM01287e: 1.0
-    - lower_bound: -1000.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Transport reactions
-    - rxnFrom: HMRdatabase
-    - confidence_score: 0.0
-  - !!omap
     - id: MAR09185
     - name: transport of D-ribulose (cytosol to extracellular)
     - metabolites: !!omap
       - MAM01743c: -1.0
       - MAM01743e: 1.0
-    - lower_bound: -1000.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Transport reactions
-    - rxnFrom: HMRdatabase
-    - confidence_score: 0.0
-  - !!omap
-    - id: MAR09187
-    - name: transport of glucose-1,6-bisphosphate (cytosol to extracellular)
-    - metabolites: !!omap
-      - MAM01966c: -1.0
-      - MAM01966e: 1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
     - subsystem:
@@ -178463,18 +178236,6 @@
     - metabolites: !!omap
       - MAM02929c: -1.0
       - MAM02929e: 1.0
-    - lower_bound: -1000.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Transport reactions
-    - rxnFrom: HMRdatabase
-    - confidence_score: 0.0
-  - !!omap
-    - id: MAR09642
-    - name: transport of ADP-ribose-2-phosphate (cytosol to extracellular)
-    - metabolites: !!omap
-      - MAM01289c: -1.0
-      - MAM01289e: 1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
     - subsystem:
@@ -191777,17 +191538,6 @@
     - rxnFrom: HMRdatabase
     - confidence_score: 0.0
   - !!omap
-    - id: MAR09156
-    - name: Exchange of dITP
-    - metabolites: !!omap
-      - MAM01714e: -1.0
-    - lower_bound: -1000.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Exchange/demand reactions
-    - rxnFrom: HMRdatabase
-    - confidence_score: 0.0
-  - !!omap
     - id: MAR09157
     - name: Exchange of hemoglobin
     - metabolites: !!omap
@@ -194654,17 +194404,6 @@
     - rxnFrom: HMRdatabase
     - confidence_score: 0.0
   - !!omap
-    - id: MAR09450
-    - name: Exchange of XTP
-    - metabolites: !!omap
-      - MAM03154e: -1.0
-    - lower_bound: -1000.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Exchange/demand reactions
-    - rxnFrom: HMRdatabase
-    - confidence_score: 0.0
-  - !!omap
     - id: MAR09451
     - name: Exchange of itaconate
     - metabolites: !!omap
@@ -194720,28 +194459,6 @@
     - rxnFrom: HMRdatabase
     - confidence_score: 0.0
   - !!omap
-    - id: MAR09456
-    - name: Exchange of ADP-glucose
-    - metabolites: !!omap
-      - MAM01286e: -1.0
-    - lower_bound: -1000.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Exchange/demand reactions
-    - rxnFrom: HMRdatabase
-    - confidence_score: 0.0
-  - !!omap
-    - id: MAR09457
-    - name: Exchange of ADP-mannose
-    - metabolites: !!omap
-      - MAM01287e: -1.0
-    - lower_bound: -1000.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Exchange/demand reactions
-    - rxnFrom: HMRdatabase
-    - confidence_score: 0.0
-  - !!omap
     - id: MAR09458
     - name: Exchange of D-ribulose
     - metabolites: !!omap
@@ -194757,17 +194474,6 @@
     - name: Exchange of creatinine
     - metabolites: !!omap
       - MAM01621e: -1.0
-    - lower_bound: -1000.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Exchange/demand reactions
-    - rxnFrom: HMRdatabase
-    - confidence_score: 0.0
-  - !!omap
-    - id: MAR09461
-    - name: Exchange of glucose-1,6-bisphosphate
-    - metabolites: !!omap
-      - MAM01966e: -1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
     - subsystem:
@@ -194900,17 +194606,6 @@
     - name: Exchange of orotate
     - metabolites: !!omap
       - MAM02659e: -1.0
-    - lower_bound: -1000.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Exchange/demand reactions
-    - rxnFrom: HMRdatabase
-    - confidence_score: 0.0
-  - !!omap
-    - id: MAR09691
-    - name: Exchange of pyridoxal-phosphate
-    - metabolites: !!omap
-      - MAM02814e: -1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
     - subsystem:
@@ -219873,11 +219568,14 @@
       - MAM01005c: 1.0
       - MAM01005e: -1.0
     - lower_bound: -1000.0
-    - upper_bound: 1000.0
+    - upper_bound: 0.0
+    - gene_reaction_rule: ENSG00000110218
     - subsystem:
       - Transport reactions
+    - references: doi:10.1038/s41586-020-2121-3
     - rxnFrom: Recon3D
     - confidence_score: 0.0
+    - notes: Release through PANX1 channels of apoptotic cells, which reduces release of the metabolite (Medina 2020). No carrier for uptake is known, so uptake is not modelled.
   - !!omap
     - id: MAR09000
     - name: Transport of 3-Methyl-2-Oxobutanoate
@@ -219970,12 +219668,17 @@
     - metabolites: !!omap
       - MAM01304c: 1.0
       - MAM01304e: -1.0
+      - MAM01115c: -1.0
+      - MAM01115e: 1.0
     - lower_bound: -1000.0
-    - upper_bound: 1000.0
+    - upper_bound: 0.0
+    - gene_reaction_rule: ENSG00000173638
     - subsystem:
       - Transport reactions
+    - references: doi:10.1124/mol.112.078642
     - rxnFrom: Recon3D
     - confidence_score: 0.0
+    - notes: SLC19A1 exports AICAR 5'-phosphate in exchange for 5-methyl-THF (Rhea 60460); export only is modelled, import of AICAR 5'-phosphate is not shown.
   - !!omap
     - id: MAR09008
     - name: Transport of Anthranilate
@@ -220117,11 +219820,14 @@
       - MAM02439c: 1.0
       - MAM02439e: -1.0
     - lower_bound: -1000.0
-    - upper_bound: 1000.0
+    - upper_bound: 0.0
+    - gene_reaction_rule: ENSG00000154122 or ENSG00000110218
     - subsystem:
       - Transport reactions
+    - references: doi:10.1371/journal.pgen.1008884;doi:10.1038/s41586-020-2121-3
     - rxnFrom: Recon3D
     - confidence_score: 0.0
+    - notes: Cells that produce ANKH release malate, citrate and succinate into the medium (HEK293; Szeri 2020), and malate is among the metabolites released through PANX1 from apoptotic cells (Medina 2020). Release only; import by SLC13A3 is the separate reaction MAR20237.
   - !!omap
     - id: MAR09031
     - name: Orotate-Glutamate Antiport
@@ -220377,35 +220083,11 @@
     - rxnFrom: Recon3D
     - confidence_score: 0.0
   - !!omap
-    - id: MAR09820
-    - name: Transport of 2-Phospho-D-Glycerate
-    - metabolites: !!omap
-      - MAM00674c: 1.0
-      - MAM00674e: -1.0
-    - lower_bound: -1000.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Transport reactions
-    - rxnFrom: Recon3D
-    - confidence_score: 0.0
-  - !!omap
     - id: MAR09821
     - name: Transport of Carnosine
     - metabolites: !!omap
       - MAM01423c: 1.0
       - MAM01423e: -1.0
-    - lower_bound: -1000.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Transport reactions
-    - rxnFrom: Recon3D
-    - confidence_score: 0.0
-  - !!omap
-    - id: MAR09822
-    - name: Transport of Choline Phosphate
-    - metabolites: !!omap
-      - MAM02738c: 1.0
-      - MAM02738e: -1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
     - subsystem:
@@ -220431,11 +220113,14 @@
       - MAM01644c: 1.0
       - MAM01644e: -1.0
     - lower_bound: -1000.0
-    - upper_bound: 1000.0
+    - upper_bound: 0.0
+    - gene_reaction_rule: ENSG00000110218
     - subsystem:
       - Transport reactions
+    - references: doi:10.1038/s41586-020-2121-3
     - rxnFrom: Recon3D
     - confidence_score: 0.0
+    - notes: Release through PANX1 channels of apoptotic cells, which reduces release of the metabolite; uptake is not modelled. The reaction is written from the extracellular to the cytosolic side, so release is negative flux.
   - !!omap
     - id: MAR09825
     - name: Transport of Dihydroxyacetone Phosphate
@@ -220443,11 +220128,14 @@
       - MAM01690c: 1.0
       - MAM01690e: -1.0
     - lower_bound: -1000.0
-    - upper_bound: 1000.0
+    - upper_bound: 0.0
+    - gene_reaction_rule: ENSG00000110218
     - subsystem:
       - Transport reactions
+    - references: doi:10.1038/s41586-020-2121-3
     - rxnFrom: Recon3D
     - confidence_score: 0.0
+    - notes: Release through PANX1 channels of apoptotic cells, which reduces release of the metabolite; uptake is not modelled. The reaction is written from the extracellular to the cytosolic side, so release is negative flux.
   - !!omap
     - id: MAR09826
     - name: Transport of Dimethylglycine
@@ -220461,41 +220149,20 @@
     - rxnFrom: Recon3D
     - confidence_score: 0.0
   - !!omap
-    - id: MAR09827
-    - name: Transport of Ethanolamine Phosphate
-    - metabolites: !!omap
-      - MAM01798c: 1.0
-      - MAM01798e: -1.0
-    - lower_bound: -1000.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Transport reactions
-    - rxnFrom: Recon3D
-    - confidence_score: 0.0
-  - !!omap
     - id: MAR09828
     - name: Transport of Fumarate
     - metabolites: !!omap
       - MAM01862c: 1.0
       - MAM01862e: -1.0
     - lower_bound: -1000.0
-    - upper_bound: 1000.0
+    - upper_bound: 0.0
+    - gene_reaction_rule: ENSG00000110218
     - subsystem:
       - Transport reactions
+    - references: doi:10.1038/s41586-020-2121-3
     - rxnFrom: Recon3D
     - confidence_score: 0.0
-  - !!omap
-    - id: MAR09829
-    - name: Transport of Glycerophosphocholine
-    - metabolites: !!omap
-      - MAM02912c: 1.0
-      - MAM02912e: -1.0
-    - lower_bound: -1000.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Transport reactions
-    - rxnFrom: Recon3D
-    - confidence_score: 0.0
+    - notes: Release through PANX1 channels of apoptotic cells, which reduces release of the metabolite (Medina 2020). Import of fumarate is the separate reaction MAR20238.
   - !!omap
     - id: MAR09830
     - name: Transport of D-Glucuronate
@@ -220545,47 +220212,11 @@
     - rxnFrom: Recon3D
     - confidence_score: 0.0
   - !!omap
-    - id: MAR09834
-    - name: Transport of XMP
-    - metabolites: !!omap
-      - MAM03150c: 1.0
-      - MAM03150e: -1.0
-    - lower_bound: -1000.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Transport reactions
-    - rxnFrom: Recon3D
-    - confidence_score: 0.0
-  - !!omap
     - id: MAR09835
     - name: Transport of Xanthosine
     - metabolites: !!omap
       - MAM03149c: 1.0
       - MAM03149e: -1.0
-    - lower_bound: -1000.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Transport reactions
-    - rxnFrom: Recon3D
-    - confidence_score: 0.0
-  - !!omap
-    - id: MAR09836
-    - name: Transport of 3-Phospho-D-Glycerate
-    - metabolites: !!omap
-      - MAM00913c: 1.0
-      - MAM00913e: -1.0
-    - lower_bound: -1000.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Transport reactions
-    - rxnFrom: Recon3D
-    - confidence_score: 0.0
-  - !!omap
-    - id: MAR09837
-    - name: Transport of UDP-Glucuronate
-    - metabolites: !!omap
-      - MAM03109c: 1.0
-      - MAM03109e: -1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
     - subsystem:
@@ -220599,11 +220230,14 @@
       - MAM02167c: 1.0
       - MAM02167e: -1.0
     - lower_bound: -1000.0
-    - upper_bound: 1000.0
+    - upper_bound: 0.0
+    - gene_reaction_rule: ENSG00000110218
     - subsystem:
       - Transport reactions
+    - references: doi:10.1038/s41586-020-2121-3
     - rxnFrom: Recon3D
     - confidence_score: 0.0
+    - notes: Release through PANX1 channels of apoptotic cells, which reduces release of the metabolite; uptake is not modelled. The reaction is written from the extracellular to the cytosolic side, so release is negative flux.
   - !!omap
     - id: MAR09839
     - name: Transport of Glycerophosphoric Acid
@@ -220611,46 +220245,14 @@
       - MAM02914c: 1.0
       - MAM02914e: -1.0
     - lower_bound: -1000.0
-    - upper_bound: 1000.0
+    - upper_bound: 0.0
+    - gene_reaction_rule: ENSG00000110218
     - subsystem:
       - Transport reactions
+    - references: doi:10.1038/s41586-020-2121-3
     - rxnFrom: Recon3D
     - confidence_score: 0.0
-  - !!omap
-    - id: MAR09840
-    - name: Transport of Nicotinate D-Ribonucleotide
-    - metabolites: !!omap
-      - MAM02585c: 1.0
-      - MAM02585e: -1.0
-    - lower_bound: -1000.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Transport reactions
-    - rxnFrom: Recon3D
-    - confidence_score: 0.0
-  - !!omap
-    - id: MAR09841
-    - name: Transport of Orotidylic Acid
-    - metabolites: !!omap
-      - MAM02660c: 1.0
-      - MAM02660e: -1.0
-    - lower_bound: -1000.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Transport reactions
-    - rxnFrom: Recon3D
-    - confidence_score: 0.0
-  - !!omap
-    - id: MAR09842
-    - name: Exchange of 2-phospho-D-glycerate
-    - metabolites: !!omap
-      - MAM00674e: -1.0
-    - lower_bound: -1000.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Exchange/demand reactions
-    - rxnFrom: Recon3D
-    - confidence_score: 0.0
+    - notes: Release through PANX1 channels of apoptotic cells, which reduces release of the metabolite; uptake is not modelled. The reaction is written from the extracellular to the cytosolic side, so release is negative flux.
   - !!omap
     - id: MAR09843
     - name: Exchange of 5-hydroxyindoleacetate
@@ -220667,17 +220269,6 @@
     - name: Exchange of 3-ureidopropionate
     - metabolites: !!omap
       - MAM00923e: -1.0
-    - lower_bound: -1000.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Exchange/demand reactions
-    - rxnFrom: Recon3D
-    - confidence_score: 0.0
-  - !!omap
-    - id: MAR09845
-    - name: Exchange of phosphocholine
-    - metabolites: !!omap
-      - MAM02738e: -1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
     - subsystem:
@@ -220711,28 +220302,6 @@
     - name: Exchange of dimethylglycine
     - metabolites: !!omap
       - MAM01708e: -1.0
-    - lower_bound: -1000.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Exchange/demand reactions
-    - rxnFrom: Recon3D
-    - confidence_score: 0.0
-  - !!omap
-    - id: MAR09849
-    - name: Exchange of ethanolamine-phosphate
-    - metabolites: !!omap
-      - MAM01798e: -1.0
-    - lower_bound: -1000.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Exchange/demand reactions
-    - rxnFrom: Recon3D
-    - confidence_score: 0.0
-  - !!omap
-    - id: MAR09850
-    - name: Exchange of sn-glycerol-3-PC
-    - metabolites: !!omap
-      - MAM02912e: -1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
     - subsystem:
@@ -220839,32 +220408,10 @@
     - rxnFrom: Recon3D
     - confidence_score: 0.0
   - !!omap
-    - id: MAR09860
-    - name: Exchange of xanthosine-5-phosphate
-    - metabolites: !!omap
-      - MAM03150e: -1.0
-    - lower_bound: -1000.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Exchange/demand reactions
-    - rxnFrom: Recon3D
-    - confidence_score: 0.0
-  - !!omap
     - id: MAR09861
     - name: Exchange of xanthosine
     - metabolites: !!omap
       - MAM03149e: -1.0
-    - lower_bound: -1000.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Exchange/demand reactions
-    - rxnFrom: Recon3D
-    - confidence_score: 0.0
-  - !!omap
-    - id: MAR09862
-    - name: Exchange of 3-phospho-D-glycerate
-    - metabolites: !!omap
-      - MAM00913e: -1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
     - subsystem:
@@ -220883,43 +220430,10 @@
     - rxnFrom: Recon3D
     - confidence_score: 0.0
   - !!omap
-    - id: MAR09864
-    - name: Exchange of UDP-glucuronate
-    - metabolites: !!omap
-      - MAM03109e: -1.0
-    - lower_bound: -1000.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Exchange/demand reactions
-    - rxnFrom: Recon3D
-    - confidence_score: 0.0
-  - !!omap
     - id: MAR09865
     - name: Exchange of 3-hydroxy-L-kynurenine
     - metabolites: !!omap
       - MAM00788e: -1.0
-    - lower_bound: -1000.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Exchange/demand reactions
-    - rxnFrom: Recon3D
-    - confidence_score: 0.0
-  - !!omap
-    - id: MAR09866
-    - name: Exchange of nicotinate ribonucleotide
-    - metabolites: !!omap
-      - MAM02585e: -1.0
-    - lower_bound: -1000.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Exchange/demand reactions
-    - rxnFrom: Recon3D
-    - confidence_score: 0.0
-  - !!omap
-    - id: MAR09867
-    - name: Exchange of orotidine-5-phosphate
-    - metabolites: !!omap
-      - MAM02660e: -1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
     - subsystem:
@@ -221838,18 +221352,6 @@
     - upper_bound: 1000.0
     - subsystem:
       - Exchange/demand reactions
-    - rxnFrom: Recon3D
-    - confidence_score: 0.0
-  - !!omap
-    - id: MAR09927
-    - name: Transport of Creatine Phosphate, Extracellular (Assumed Diffusion)
-    - metabolites: !!omap
-      - MAM01620c: -1.0
-      - MAM01620e: 1.0
-    - lower_bound: -1000.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Transport reactions
     - rxnFrom: Recon3D
     - confidence_score: 0.0
   - !!omap
@@ -226409,18 +225911,6 @@
     - rxnFrom: Recon3D
     - confidence_score: 0.0
   - !!omap
-    - id: MAR10396
-    - name: Transport of O-Phospho-L-Serine, Diffusion
-    - metabolites: !!omap
-      - MAM00916c: -1.0
-      - MAM00916e: 1.0
-    - lower_bound: -1000.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Transport reactions
-    - rxnFrom: Recon3D
-    - confidence_score: 0.0
-  - !!omap
     - id: MAR10397
     - name: Transport of L-Saccharopinate, Intracellular
     - metabolites: !!omap
@@ -226929,17 +226419,6 @@
     - name: Exchange of Phenyllactate
     - metabolites: !!omap
       - MAM03882e: -1.0
-    - lower_bound: -1000.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Exchange/demand reactions
-    - rxnFrom: Recon3D
-    - confidence_score: 0.0
-  - !!omap
-    - id: MAR10441
-    - name: Exchange of 3-phosphoserine
-    - metabolites: !!omap
-      - MAM00916e: -1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
     - subsystem:
@@ -238657,19 +238136,6 @@
     - rxnFrom: Recon3D
     - confidence_score: 0.0
   - !!omap
-    - id: MAR11319
-    - name: Thiamine Monophosphate Transport (Passive - Red Blood Cell)
-    - metabolites: !!omap
-      - MAM02983c: 1.0
-      - MAM02983e: -1.0
-    - lower_bound: -1000.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Transport reactions
-    - references: PMID:21749716
-    - rxnFrom: Recon3D
-    - confidence_score: 0.0
-  - !!omap
     - id: MAR11320
     - name: Thiamine Transprot (Passive - Red Blood Cell)
     - metabolites: !!omap
@@ -239021,17 +238487,6 @@
     - name: Exchange of N-acetylneuraminate
     - metabolites: !!omap
       - MAM02543e: -1.0
-    - lower_bound: -1000.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Exchange/demand reactions
-    - rxnFrom: Recon3D
-    - confidence_score: 0.0
-  - !!omap
-    - id: MAR11349
-    - name: Exchange of creatine-phosphate
-    - metabolites: !!omap
-      - MAM01620e: -1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
     - subsystem:
@@ -245638,12 +245093,13 @@
       - MAM02930e: 1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: ENSG00000103222 or ENSG00000165029
+    - gene_reaction_rule: ENSG00000103222 or ENSG00000118777
     - subsystem:
       - Transport reactions
     - annotation: !!omap
       - ec-code:
         - 7.6.2.2
+    - references: doi:10.1073/pnas.0603734103;doi:10.1074/jbc.M109.064162
     - rxnFrom: Recon3D
     - confidence_score: 0.0
   - !!omap
@@ -247783,12 +247239,15 @@
     - metabolites: !!omap
       - MAM01841c: -1.0
       - MAM01841e: 1.0
-    - lower_bound: -1000.0
+    - lower_bound: 0.0
     - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000110218
     - subsystem:
       - Transport reactions
+    - references: doi:10.1038/s41586-020-2121-3
     - rxnFrom: Recon3D
     - confidence_score: 0.0
+    - notes: Release through PANX1 channels of apoptotic cells, which reduces release of the metabolite; uptake is not modelled.
   - !!omap
     - id: MAR11974
     - name: Exchange of fructose-1,6-bisphosphate
@@ -270042,6 +269501,38 @@
     - rxnFrom: HumanGEM
     - confidence_score: 0.0
     - notes: The aldolase step (SHMT1) is in the cytosol; the carrier is not known.
+  - !!omap
+    - id: MAR20237
+    - name: transport of malate (extracellular to cytosol)
+    - metabolites: !!omap
+      - MAM02519c: 3.0
+      - MAM02519e: -3.0
+      - MAM02439c: 1.0
+      - MAM02439e: -1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000158296
+    - subsystem:
+      - Transport reactions
+    - rxnFrom: HumanGEM
+    - confidence_score: 0.0
+    - notes: SLC13A3 imports malate with three sodium ions (UniProt Q8WWT9); the sodium-coupled succinate reaction MAR04938 is written the same way.
+  - !!omap
+    - id: MAR20238
+    - name: transport of fumarate (extracellular to cytosol)
+    - metabolites: !!omap
+      - MAM02519c: 3.0
+      - MAM02519e: -3.0
+      - MAM01862c: 1.0
+      - MAM01862e: -1.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: ENSG00000007216 or ENSG00000158296
+    - subsystem:
+      - Transport reactions
+    - rxnFrom: HumanGEM
+    - confidence_score: 0.0
+    - notes: SLC13A2 and SLC13A3 import fumarate with three sodium ions (UniProt Q13183, Q8WWT9); the sodium-coupled succinate reaction MAR04938 is written the same way.
 - genes:
   - !!omap
     - id: ENSG00000000419
@@ -270791,6 +270282,9 @@
     - id: ENSG00000073060
     - name: SCARB1
   - !!omap
+    - id: ENSG00000073150
+    - name: PANX2
+  - !!omap
     - id: ENSG00000073417
     - name: PDE8A
   - !!omap
@@ -271183,6 +270677,9 @@
   - !!omap
     - id: ENSG00000091140
     - name: DLD
+  - !!omap
+    - id: ENSG00000091262
+    - name: ABCC6
   - !!omap
     - id: ENSG00000091483
     - name: FH
@@ -272140,6 +271637,9 @@
   - !!omap
     - id: ENSG00000110203
     - name: FOLR3
+  - !!omap
+    - id: ENSG00000110218
+    - name: PANX1
   - !!omap
     - id: ENSG00000110245
     - name: APOC3
@@ -274055,6 +273555,9 @@
     - id: ENSG00000138135
     - name: CH25H
   - !!omap
+    - id: ENSG00000138172
+    - name: CALHM2
+  - !!omap
     - id: ENSG00000138185
     - name: ENTPD1
   - !!omap
@@ -275015,6 +274518,9 @@
     - id: ENSG00000152642
     - name: GPD1L
   - !!omap
+    - id: ENSG00000152661
+    - name: GJA1
+  - !!omap
     - id: ENSG00000152683
     - name: SLC30A6
   - !!omap
@@ -275080,6 +274586,9 @@
   - !!omap
     - id: ENSG00000154080
     - name: CHST9
+  - !!omap
+    - id: ENSG00000154122
+    - name: ANKH
   - !!omap
     - id: ENSG00000154227
     - name: CERS3
@@ -277268,6 +276777,9 @@
     - id: ENSG00000183010
     - name: PYCR1
   - !!omap
+    - id: ENSG00000183018
+    - name: SPNS2
+  - !!omap
     - id: ENSG00000183023
     - name: SLC8A1
   - !!omap
@@ -277444,6 +276956,9 @@
   - !!omap
     - id: ENSG00000185883
     - name: ATP6V0C
+  - !!omap
+    - id: ENSG00000185933
+    - name: CALHM1
   - !!omap
     - id: ENSG00000185973
     - name: TMLHE
@@ -278053,6 +277568,9 @@
   - !!omap
     - id: ENSG00000205560
     - name: CPT1B
+  - !!omap
+    - id: ENSG00000205639
+    - name: MFSD2B
   - !!omap
     - id: ENSG00000205669
     - name: ACOT6
