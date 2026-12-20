@@ -1,0 +1,64 @@
+entity	field	before	after	note
+MAR05303	lower_bound	-1000	0	release only
+MAR05303	gene_reaction_rule		PANX1 or PANX2 or ANKH or CALHM1 or CALHM2 or ABCC6	PANX1, PANX2, ANKH, CALHM1, CALHM2 and ABCC6 are needed for ATP release in the cell systems studied; ABCC6 is not itself the carrier
+MAR05303	references	PMID:10913128;PMID:11147574;PMID:11557556;PMID:12269403;PMID:14613890;PMID:15210701;PMID:15958381;PMID:17124168;PMID:179827;PMID:18697206;PMID:3031070;PMID:3244197;PMID:9305892	PMID:10913128;PMID:11147574;PMID:11557556;PMID:12269403;PMID:14613890;PMID:15210701;PMID:15958381;PMID:17124168;PMID:18697206;PMID:3031070;PMID:3244197;PMID:9305892;doi:10.1038/nature09413;doi:10.1371/journal.pgen.1008884;doi:10.1002/jbmr.4528;doi:10.1038/nature11906;doi:10.1038/s41467-023-36861-x;doi:10.1126/sciadv.aba8105;doi:10.1073/pnas.1319582110	the dog shock paper PMID:179827 does not concern this transport
+MAR04947	lower_bound	-1000	0	release only
+MAR04947	gene_reaction_rule		PANX1 or ANKH or ABCC6	
+MAR04947	references	PMID:179827;PMID:9305892	PMID:9305892;doi:10.1038/nature09413;doi:10.1371/journal.pgen.1008884;doi:10.1073/pnas.1319582110	
+MAR04947	notes		UTP release through PANX1 channels of apoptotic cells (Chekeni 2010); cells with ANKH or ABCC6 release nucleotides, UTP among them for ABCC6 (Jansen 2013) and indicated by raised UMP for ANKH (Szeri 2020). ABCC6 is not itself the carrier and the mechanism of ANKH is not known. Release only.	
+MAR07787	gene_reaction_rule		ANKH or ABCC6	
+MAR07787	references		doi:10.1371/journal.pgen.1008884;doi:10.1073/pnas.1319582110	
+MAR07787	notes		CTP release was shown for cells with ABCC6 (Jansen 2013), which is not itself the carrier, and is indicated by a non-significant rise of CMP for ANKH (Szeri 2020); the mechanism of ANKH is not known. Release only.	
+MAR07774	gene_reaction_rule		GJA1	
+MAR07774	lower_bound	0	-1000	gradient-driven in both directions
+MAR07774	references		doi:10.1089/scd.2010.0295;doi:10.1096/fj.00-0566fje	
+MAR07774	notes		Connexin 43 hemichannels carry NAD+ in both directions, driven by the gradient, in mouse fibroblasts and reconstituted vesicles; release was shown in human bone-marrow stem cells in calcium-free medium, which opens the hemichannels.	
+MAR00782	gene_reaction_rule		SPNS2 or MFSD2B	
+MAR00782	lower_bound	-1000	0	export only; import of S1P by these transporters is not shown
+MAR00782	references		doi:10.1096/fj.12-219618;doi:10.1172/JCI60746	
+MAR08240	gene_reaction_rule		SPNS2	
+MAR08240	lower_bound	-1000	0	export only; import is not shown
+MAR08240	references		doi:10.1096/fj.12-219618	
+MAR11802	gene_reaction_rule	ABCC1 or ABCA1	ABCC1 or ABCG2	
+MAR11802	references		doi:10.1073/pnas.0603734103;doi:10.1074/jbc.M109.064162	
+MAR09825	upper_bound	1000	0	written e <=> c, so negative flux is release
+MAR09825	gene_reaction_rule		PANX1	
+MAR09825	references		doi:10.1038/s41586-020-2121-3	
+MAR09825	notes		Release through PANX1 channels of apoptotic cells, which reduces release of the metabolite; uptake is not modelled. The reaction is written from the extracellular to the cytosolic side, so release is negative flux.	
+MAR09838	upper_bound	1000	0	written e <=> c, so negative flux is release
+MAR09838	gene_reaction_rule		PANX1	
+MAR09838	references		doi:10.1038/s41586-020-2121-3	
+MAR09838	notes		Release through PANX1 channels of apoptotic cells, which reduces release of the metabolite; uptake is not modelled. The reaction is written from the extracellular to the cytosolic side, so release is negative flux.	
+MAR09839	upper_bound	1000	0	written e <=> c, so negative flux is release
+MAR09839	gene_reaction_rule		PANX1	
+MAR09839	references		doi:10.1038/s41586-020-2121-3	
+MAR09839	notes		Release through PANX1 channels of apoptotic cells, which reduces release of the metabolite; uptake is not modelled. The reaction is written from the extracellular to the cytosolic side, so release is negative flux.	
+MAR09824	upper_bound	1000	0	written e <=> c, so negative flux is release
+MAR09824	gene_reaction_rule		PANX1	
+MAR09824	references		doi:10.1038/s41586-020-2121-3	
+MAR09824	notes		Release through PANX1 channels of apoptotic cells, which reduces release of the metabolite; uptake is not modelled. The reaction is written from the extracellular to the cytosolic side, so release is negative flux.	
+MAR11973	lower_bound	-1000	0	release only
+MAR11973	gene_reaction_rule		PANX1	
+MAR11973	references		doi:10.1038/s41586-020-2121-3	
+MAR11973	notes		Release through PANX1 channels of apoptotic cells, which reduces release of the metabolite; uptake is not modelled.	
+MAR09007	upper_bound	1000	0	written e <=> c, so negative flux is export
+MAR09007	gene_reaction_rule		SLC19A1	
+MAR09007	references		doi:10.1124/mol.112.078642	
+MAR09007	metabolites	MAM01304c:1.0;MAM01304e:-1.0	MAM01304c:1.0;MAM01304e:-1.0;MAM01115c:-1.0;MAM01115e:1.0	antiport with 5-methyl-THF: AICAR[c] + 5-methyl-THF[e] <=> AICAR[e] + 5-methyl-THF[c] at negative flux
+MAR09007	notes		SLC19A1 exports AICAR 5'-phosphate in exchange for 5-methyl-THF (Rhea 60460); export only is modelled, import of AICAR 5'-phosphate is not shown.	
+MAR09030	upper_bound	1000	0	written e <=> c, so negative flux is release
+MAR09030	gene_reaction_rule		ANKH or PANX1	ANKH-expressing cells release malate
+MAR09030	references		doi:10.1371/journal.pgen.1008884;doi:10.1038/s41586-020-2121-3	
+MAR09030	notes		Cells that produce ANKH release malate, citrate and succinate into the medium (HEK293; Szeri 2020), and malate is among the metabolites released through PANX1 from apoptotic cells (Medina 2020). Release only; import by SLC13A3 is the separate reaction MAR20238.	
+MAR05303	notes		ATP release in the cell systems studied depends on PANX1, PANX2, ANKH, CALHM1, CALHM2 and ABCC6. ABCC6 does not carry nucleotides itself and induces their release by an unknown mechanism (Jansen 2013); the mechanism of ANKH is not known. Release only.	
+MAR09828	upper_bound	1000	0	written e <=> c, so negative flux is release
+MAR09828	gene_reaction_rule		PANX1	
+MAR09828	references		doi:10.1038/s41586-020-2121-3	
+MAR09828	notes		Release through PANX1 channels of apoptotic cells, which reduces release of the metabolite (Medina 2020). Import of fumarate is the separate reaction MAR20239.	
+MAR08999	upper_bound	1000	0	written e <=> c, so negative flux is release
+MAR08999	gene_reaction_rule		PANX1	
+MAR08999	references		doi:10.1038/s41586-020-2121-3	
+MAR08999	notes		Release through PANX1 channels of apoptotic cells, which reduces release of the metabolite (Medina 2020). No carrier for uptake is known, so uptake is not modelled.	
+MAR04994	gene_reaction_rule	SLC22A1	SLC22A1 or PANX1	spermidine is released through PANX1 channels of apoptotic cells
+MAR04994	references	PMID:1526979	PMID:1526979;doi:10.1038/s41586-020-2121-3	
+MAR04994	notes		The earlier rule names SLC22A1; in apoptotic cells spermidine is also released through PANX1 channels (Medina 2020).	

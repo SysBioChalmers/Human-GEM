@@ -10,6 +10,10 @@
 | Full report | [model_qc_summary.md](model_qc_summary.md) |
 
 **Regression(s):**
-- Reactions split across compartments: [**27**](qc_split_compartments.csv)
+- Reactions flagged by MACAW dead-end test: [**1384**](macaw_results.tsv)
+
+**Improved:**
+- Charge-imbalanced reactions: [**76**](balance_results.csv)
+- Structure vs formula/charge inconsistencies: [**47**](qc_structure_consistency.csv)
 
 :white_check_mark: unchanged &middot; :sparkles: improved vs `develop` &middot; :warning: pre-existing, non-blocking &middot; :x: regression
