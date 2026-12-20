@@ -40,9 +40,13 @@ MAR02571,15(R)-HEPE hydrolysis,,2
 MAR02577,15(R)-HEPE hydrolysis,,2
 MAR03055,"(9Z,12Z,15Z,18Z)-tetracosatetraenoyl-CoA oxidation",,-8
 MAR03119,tryptase (melatonin),,2
+MAR03167,glutathione transferase (urate),,1
+MAR03168,peptidyl-dipeptidase A (melatonin),,1
+MAR03255,melatonin radical to cyclic-3-hydroxymelatonin conversion,,1
 MAR03265,prostaglandin-F synthase (monodehydroascorbate),,1
 MAR03830,"enoyl-CoA hydratase (9,10-12,13-diepoxy-octadecanoate)",,1
 MAR03962,prostaglandin D2 dehydration (9-deoxy-delta12-PGD2),,-2
+MAR04007,gamma-tocopheroxyl radical hydration (8alpha-hydroxy-gamma-tocopherone),,1
 MAR04015,noradrenaline to noradrenochrome conversion,,4
 MAR04027,Microsomal Epoxide Hydrolase,,2
 MAR04029,Microsomal Epoxide Hydrolase,,2
@@ -51,8 +55,15 @@ MAR04033,Microsomal Epoxide Hydrolase,,2
 MAR04035,Microsomal Epoxide Hydrolase,,2
 MAR04037,Microsomal Epoxide Hydrolase,,2
 MAR04549,6-hydroxymelatonin-sulfate to 6-hydroxymelatonin conversion,,-2
+MAR04552,hydroxide to melatonin radical conversion,,1
+MAR04553,cyclic-3-hydroxymelatonin hydrolysis,,-1
 MAR04763,heme oxygenase (biliverdin-producing) (hemoglobin),,1
 MAR06393,hydroxide to dehydroascorbic acid conversion,,1
+MAR06456,gamma-tocopheroxyl-radical to gamma-tocopherol conversion,,-1
+MAR06457,8alpha-hydroxy-gamma-tocopherone to gamma-tocopheroxyl-radical conversion,,-1
+MAR06459,5-nitro-gamma-tocopherol to gamma-tocopheroxyl-radical conversion,,-1
+MAR06605,urate radical hydrolysis to hydroxide,,-1
+MAR06608,hydroxide to hydroxyl radical conversion,,1
 MAR06634,cytochrome P450 (retinol to 4-oxoretinol),,2
 MAR06720,kynurenine glucuronidation,,-2
 MAR06740,dopa decarboxylase (salsolinol-1-carboxylate),,2

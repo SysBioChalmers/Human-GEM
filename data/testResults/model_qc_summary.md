@@ -30,7 +30,7 @@ _The alarm and the warning flag only directions that the estimated ΔG'm makes v
 | [Metabolites missing charge](README.md#metabolites-missing-charge) | 0 | 0 | :white_check_mark: |
 | [Formula or charge differs across compartments](README.md#formula-or-charge-differs-across-compartments) | [1](qc_cross_compartment_formulas.csv) | new | :warning: |
 | [Mass-imbalanced reactions](README.md#mass-imbalanced-reactions) | 0 | 0 | :white_check_mark: |
-| [Charge-imbalanced reactions](README.md#charge-imbalanced-reactions) | [76](balance_results.csv) | -11 | :sparkles: |
+| [Charge-imbalanced reactions](README.md#charge-imbalanced-reactions) | [87](balance_results.csv) | 0 | :warning: |
 | [Structure vs formula/charge inconsistencies](README.md#structure-vs-formulacharge-inconsistencies) | [48](qc_structure_consistency.csv) | 0 | :warning: |
 
 #### Network structure
@@ -41,8 +41,8 @@ _The alarm and the warning flag only directions that the estimated ΔG'm makes v
 | [Exact-duplicate reaction groups](README.md#exact-duplicate-reaction-groups) | 0 | 0 | :white_check_mark: |
 | [Reactions flagged as MACAW duplicates](README.md#reactions-flagged-as-macaw-duplicates) | [338](macaw_results.tsv) | 0 | :warning: |
 | [Twin reactions with a missing or conflicting EC number](README.md#twin-reactions-with-a-missing-or-conflicting-ec-number) | 0 | 0 | :white_check_mark: |
-| [Reactions flagged by MACAW dead-end test](README.md#reactions-flagged-by-macaw-dead-end-test) | [1380](macaw_results.tsv) | -2 | :sparkles: |
-| [Reactions split across compartments](README.md#reactions-split-across-compartments) | [26](qc_split_compartments.csv) | 0 | :warning: |
+| [Reactions flagged by MACAW dead-end test](README.md#reactions-flagged-by-macaw-dead-end-test) | [1382](macaw_results.tsv) | 0 | :warning: |
+| [Reactions split across compartments](README.md#reactions-split-across-compartments) | [27](qc_split_compartments.csv) | +1 | :x: |
 | [Reaction bound / GPR issues](README.md#reaction-bound--gpr-issues) | 0 | 0 | :white_check_mark: |
 | [Unused metabolites](README.md#unused-metabolites) | 0 | 0 | :white_check_mark: |
 | [Unused genes](README.md#unused-genes) | 0 | 0 | :white_check_mark: |
@@ -87,7 +87,7 @@ _The alarm and the warning flag only directions that the estimated ΔG'm makes v
 | Section | Test | Score |
 | --- | --- | ---: |
 | Consistency | Mass Balance | 99.4% |
-| Consistency | Charge Balance | 98.9% |
+| Consistency | Charge Balance | 98.8% |
 | Consistency | Metabolite Connectivity | 100.0% |
 | Annotation - Metabolites | Presence of Metabolite Annotation | 100.0% |
 | Annotation - Metabolites | Metabolite Annotations Per Database | 47.1% |
