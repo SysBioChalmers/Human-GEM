@@ -12026,13 +12026,6 @@
     - formula: C11H15N5O3S
     - metFrom: HMRdatabase
   - !!omap
-    - id: MAM01117c
-    - name: 5-nitro-gamma-tocopherol
-    - compartment: c
-    - charge: 0.0
-    - formula: C28H47NO4
-    - metFrom: HMRdatabase
-  - !!omap
     - id: MAM01118c
     - name: 5-oxo-(6E)-12-epi-LTB4
     - compartment: c
@@ -13081,13 +13074,6 @@
     - compartment: c
     - charge: -1.0
     - formula: C14H23O3
-    - metFrom: HMRdatabase
-  - !!omap
-    - id: MAM01211c
-    - name: 8alpha-hydroxy-gamma-tocopherone
-    - compartment: c
-    - charge: 0.0
-    - formula: C28H48O3
     - metFrom: HMRdatabase
   - !!omap
     - id: MAM01212c
@@ -18528,13 +18514,6 @@
     - formula: Cu
     - metFrom: HMRdatabase
   - !!omap
-    - id: MAM01625c
-    - name: cyclic-3-hydroxymelatonin
-    - compartment: c
-    - charge: 0.0
-    - formula: C13H16N2O3
-    - metFrom: HMRdatabase
-  - !!omap
     - id: MAM01626c
     - name: cys-gly
     - compartment: c
@@ -22655,20 +22634,6 @@
     - formula: C28H48O2
     - metFrom: HMRdatabase
   - !!omap
-    - id: MAM01936c
-    - name: gamma-tocopheroxyl-radical
-    - compartment: c
-    - charge: 0.0
-    - formula: C28H47O2
-    - metFrom: HMRdatabase
-  - !!omap
-    - id: MAM01937c
-    - name: gamma-tocopheryl-quinone
-    - compartment: c
-    - charge: 0.0
-    - formula: C28H48O3
-    - metFrom: HMRdatabase
-  - !!omap
     - id: MAM01938c
     - name: gamma-tocotrienol
     - compartment: c
@@ -25586,13 +25551,6 @@
     - compartment: c
     - charge: 0.0
     - formula: C3H6O2
-    - metFrom: HMRdatabase
-  - !!omap
-    - id: MAM02149c
-    - name: hydroxyl radical
-    - compartment: c
-    - charge: 0.0
-    - formula: HO
     - metFrom: HMRdatabase
   - !!omap
     - id: MAM02150c
@@ -29052,13 +29010,6 @@
     - formula: C17H9N2O7
     - metFrom: HMRdatabase
   - !!omap
-    - id: MAM02459c
-    - name: melatonin radical
-    - compartment: c
-    - charge: 0.0
-    - formula: C13H17N2O3
-    - metFrom: HMRdatabase
-  - !!omap
     - id: MAM02460c
     - name: melatonin
     - compartment: c
@@ -30576,13 +30527,6 @@
     - compartment: c
     - charge: 0.0
     - formula: N2
-    - metFrom: HMRdatabase
-  - !!omap
-    - id: MAM02590c
-    - name: nitrosoperoxycarbonate
-    - compartment: c
-    - charge: -1.0
-    - formula: CNO5
     - metFrom: HMRdatabase
   - !!omap
     - id: MAM02591c
@@ -32269,13 +32213,6 @@
     - compartment: m
     - charge: 0.0
     - formula: C10H14O
-    - metFrom: HMRdatabase
-  - !!omap
-    - id: MAM02714c
-    - name: peroxynitrite
-    - compartment: c
-    - charge: -1.0
-    - formula: NO3
     - metFrom: HMRdatabase
   - !!omap
     - id: MAM02715m
@@ -37490,13 +37427,6 @@
     - compartment: e
     - charge: 0.0
     - formula: C4H4N2O2
-    - metFrom: HMRdatabase
-  - !!omap
-    - id: MAM03119c
-    - name: urate radical
-    - compartment: c
-    - charge: 0.0
-    - formula: C5H3N4O3
     - metFrom: HMRdatabase
   - !!omap
     - id: MAM03120c
@@ -52136,13 +52066,6 @@
     - formula: C13H16N2O4
     - metFrom: Recon3D
   - !!omap
-    - id: MAM02714e
-    - name: peroxynitrite
-    - compartment: e
-    - charge: -1.0
-    - formula: NO3
-    - metFrom: Recon3D
-  - !!omap
     - id: MAM02134e
     - name: homocysteine-thiolactone
     - compartment: e
@@ -63595,50 +63518,6 @@
       - ec-code:
         - 1.11.1.7
     - references: PMID:10600166
-    - rxnFrom: HMRdatabase
-    - confidence_score: 0.0
-  - !!omap
-    - id: MAR06605
-    - name: urate radical hydrolysis to hydroxide
-    - metabolites: !!omap
-      - MAM02040c: -1.0
-      - MAM02147c: 1.0
-      - MAM03119c: -1.0
-      - MAM03120c: 1.0
-    - lower_bound: -1000.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Purine metabolism
-    - references: PMID:8325534
-    - rxnFrom: HMRdatabase
-    - confidence_score: 0.0
-  - !!omap
-    - id: MAR06606
-    - name: ascorbate to monodehydroascorbate conversion
-    - metabolites: !!omap
-      - MAM01368c: -1.0
-      - MAM02489c: 1.0
-      - MAM03119c: -1.0
-      - MAM03120c: 1.0
-    - lower_bound: -1000.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Purine metabolism
-    - references: PMID:8325534
-    - rxnFrom: HMRdatabase
-    - confidence_score: 0.0
-  - !!omap
-    - id: MAR06607
-    - name: urate radical hydrolysis to hydroxyl radical
-    - metabolites: !!omap
-      - MAM02040c: -1.0
-      - MAM02149c: 1.0
-      - MAM03119c: -1.0
-      - MAM03120c: 1.0
-    - lower_bound: -1000.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Purine metabolism
     - rxnFrom: HMRdatabase
     - confidence_score: 0.0
   - !!omap
@@ -84558,18 +84437,6 @@
       - MAM01397r: -1.0
       - MAM01398r: 2.0
     - lower_bound: 0.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - ROS detoxification
-    - rxnFrom: HMRdatabase
-    - confidence_score: 0.0
-  - !!omap
-    - id: MAR06608
-    - name: hydroxide to hydroxyl radical conversion
-    - metabolites: !!omap
-      - MAM02147c: -1.0
-      - MAM02149c: 1.0
-    - lower_bound: -1000.0
     - upper_bound: 1000.0
     - subsystem:
       - ROS detoxification
@@ -144059,21 +143926,6 @@
     - rxnFrom: HMRdatabase
     - confidence_score: 0.0
   - !!omap
-    - id: MAR08619
-    - name: ascorbate to dehydroascorbic acid conversion (O2-)
-    - metabolites: !!omap
-      - MAM01368c: -1.0
-      - MAM01655c: 1.0
-      - MAM02039c: -2.0
-      - MAM02041c: 2.0
-      - MAM02631c: -2.0
-    - lower_bound: 0.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Ascorbate and aldarate metabolism
-    - rxnFrom: HMRdatabase
-    - confidence_score: 0.0
-  - !!omap
     - id: MAR08620
     - name: glutathione:dehydroascorbate oxidoreductase
     - metabolites: !!omap
@@ -146313,35 +146165,6 @@
     - rxnFrom: HMRdatabase
     - confidence_score: 0.0
   - !!omap
-    - id: MAR04552
-    - name: hydroxide to melatonin radical conversion
-    - metabolites: !!omap
-      - MAM02147c: -1.0
-      - MAM02459c: 1.0
-      - MAM02460c: -1.0
-    - lower_bound: -1000.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Serotonin and melatonin biosynthesis
-    - references: PMID:12044950
-    - rxnFrom: HMRdatabase
-    - confidence_score: 0.0
-  - !!omap
-    - id: MAR04553
-    - name: cyclic-3-hydroxymelatonin hydrolysis
-    - metabolites: !!omap
-      - MAM01625c: -1.0
-      - MAM02040c: -1.0
-      - MAM02147c: 1.0
-      - MAM02459c: 1.0
-    - lower_bound: -1000.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Serotonin and melatonin biosynthesis
-    - references: PMID:12044950
-    - rxnFrom: HMRdatabase
-    - confidence_score: 0.0
-  - !!omap
     - id: MAR04554
     - name: Pictet-Spengler condensation of serotonin with formaldehyde
     - metabolites: !!omap
@@ -147829,91 +147652,6 @@
     - rxnFrom: HMRdatabase
     - confidence_score: 0.0
     - notes: Acyl-CoA synthetase and thioesterase steps included in this lumped reaction have no identified enzyme; the thiolase (HADHA and HADHB, the trifunctional protein) is inferred from its activity on 2-methyl-branched 3-oxoacyl-CoAs, which the matrix 3-ketoacyl-CoA thiolase does not cleave.
-  - !!omap
-    - id: MAR06456
-    - name: gamma-tocopheroxyl-radical to gamma-tocopherol conversion
-    - metabolites: !!omap
-      - MAM01935c: 1.0
-      - MAM01936c: -1.0
-      - MAM02039c: -1.0
-    - lower_bound: -1000.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Vitamin E metabolism
-    - references: PMID:9789014
-    - rxnFrom: HMRdatabase
-    - confidence_score: 0.0
-  - !!omap
-    - id: MAR06457
-    - name: 8alpha-hydroxy-gamma-tocopherone to gamma-tocopheroxyl-radical conversion
-    - metabolites: !!omap
-      - MAM01211c: -1.0
-      - MAM01936c: 1.0
-      - MAM02147c: 1.0
-    - lower_bound: -1000.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Vitamin E metabolism
-    - references: PMID:10385606;PMID:9789014;PMID:11722951
-    - rxnFrom: HMRdatabase
-    - confidence_score: 0.0
-  - !!omap
-    - id: MAR06458
-    - name: 8alpha-hydroxy-gamma-tocopherone to gamma-tocopheryl-quinone conversion
-    - metabolites: !!omap
-      - MAM01211c: -1.0
-      - MAM01937c: 1.0
-    - lower_bound: -1000.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Vitamin E metabolism
-    - references: PMID:9789014;PMID:11722951
-    - rxnFrom: HMRdatabase
-    - confidence_score: 0.0
-  - !!omap
-    - id: MAR06459
-    - name: 5-nitro-gamma-tocopherol to gamma-tocopheroxyl-radical conversion
-    - metabolites: !!omap
-      - MAM01117c: -1.0
-      - MAM01936c: 1.0
-      - MAM02588c: 1.0
-    - lower_bound: -1000.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Vitamin E metabolism
-    - references: PMID:11890747;PMID:9789014
-    - rxnFrom: HMRdatabase
-    - confidence_score: 0.0
-  - !!omap
-    - id: MAR06460
-    - name: 5-nitro-gamma-tocopherol hydrolysis
-    - metabolites: !!omap
-      - MAM01117c: -1.0
-      - MAM01935c: 1.0
-      - MAM02039c: 1.0
-      - MAM02040c: -1.0
-      - MAM02714c: 1.0
-    - lower_bound: -1000.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Vitamin E metabolism
-    - references: PMID:11890747
-    - rxnFrom: HMRdatabase
-    - confidence_score: 0.0
-  - !!omap
-    - id: MAR06461
-    - name: nitrosoperoxycarbonate decarboxylation
-    - metabolites: !!omap
-      - MAM01596c: 1.0
-      - MAM02590c: -1.0
-      - MAM02714c: 1.0
-    - lower_bound: 0.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Vitamin E metabolism
-    - references: PMID:9425126
-    - rxnFrom: HMRdatabase
-    - confidence_score: 0.0
   - !!omap
     - id: MAR06465
     - name: leukotriene-B4 20-monooxygenase (gamma-tocopherol)
@@ -207026,25 +206764,6 @@
     - rxnFrom: Recon3D
     - confidence_score: 0.0
   - !!omap
-    - id: MAR03120
-    - name: glutathione transferase (melatonin)
-    - metabolites: !!omap
-      - MAM01839c: 3.0
-      - MAM02039c: -4.0
-      - MAM02040c: 2.0
-      - MAM02460c: -3.0
-      - MAM02631c: -4.0
-    - lower_bound: 0.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Tryptophan metabolism
-    - annotation: !!omap
-      - ec-code:
-        - 2.5.1.18
-    - references: PMID:12044950
-    - rxnFrom: Recon3D
-    - confidence_score: 0.0
-  - !!omap
     - id: MAR03124
     - name: Glutathione Transferase
     - metabolites: !!omap
@@ -207374,41 +207093,6 @@
     - rxnFrom: Recon3D
     - confidence_score: 0.0
   - !!omap
-    - id: MAR03167
-    - name: glutathione transferase (urate)
-    - metabolites: !!omap
-      - MAM02039c: 1.0
-      - MAM03119c: 1.0
-      - MAM03120c: -1.0
-    - lower_bound: 0.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Purine metabolism
-    - annotation: !!omap
-      - ec-code:
-        - 2.5.1.18
-    - references: PMID:8325534
-    - rxnFrom: Recon3D
-    - confidence_score: 0.0
-  - !!omap
-    - id: MAR03168
-    - name: peptidyl-dipeptidase A (melatonin)
-    - metabolites: !!omap
-      - MAM02039c: 1.0
-      - MAM02040c: -1.0
-      - MAM02459c: 1.0
-      - MAM02460c: -1.0
-    - lower_bound: -1000.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Tryptophan metabolism
-    - annotation: !!omap
-      - ec-code:
-        - 3.4.15.1
-    - references: PMID:12044950
-    - rxnFrom: Recon3D
-    - confidence_score: 0.0
-  - !!omap
     - id: MAR03169
     - name: Glucuronosyltransferase
     - metabolites: !!omap
@@ -207560,20 +207244,6 @@
       - ec-code:
         - 2.8.2.11
     - references: PMID:1330860
-    - rxnFrom: Recon3D
-    - confidence_score: 0.0
-  - !!omap
-    - id: MAR03255
-    - name: melatonin radical to cyclic-3-hydroxymelatonin conversion
-    - metabolites: !!omap
-      - MAM01625c: 1.0
-      - MAM02039c: 1.0
-      - MAM02459c: -1.0
-    - lower_bound: 0.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Tryptophan metabolism
-    - references: PMID:12044950
     - rxnFrom: Recon3D
     - confidence_score: 0.0
   - !!omap
@@ -211106,21 +210776,6 @@
       - ec-code:
         - 1.3.3.6
     - references: PMID:11356164;PMID:7775433
-    - rxnFrom: Recon3D
-    - confidence_score: 0.0
-  - !!omap
-    - id: MAR04007
-    - name: gamma-tocopheroxyl radical hydration (8alpha-hydroxy-gamma-tocopherone)
-    - metabolites: !!omap
-      - MAM01211c: 1.0
-      - MAM01936c: -1.0
-      - MAM02039c: 1.0
-      - MAM02040c: -1.0
-    - lower_bound: -1000.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Vitamin E metabolism
-    - references: PMID:10385606;PMID:11722951;PMID:9789014
     - rxnFrom: Recon3D
     - confidence_score: 0.0
   - !!omap
@@ -219827,7 +219482,7 @@
     - references: doi:10.1371/journal.pgen.1008884;doi:10.1038/s41586-020-2121-3
     - rxnFrom: Recon3D
     - confidence_score: 0.0
-    - notes: Cells that produce ANKH release malate, citrate and succinate into the medium (HEK293; Szeri 2020), and malate is among the metabolites released through PANX1 from apoptotic cells (Medina 2020). Release only; import by SLC13A3 is the separate reaction MAR20237.
+    - notes: Cells that produce ANKH release malate, citrate and succinate into the medium (HEK293; Szeri 2020), and malate is among the metabolites released through PANX1 from apoptotic cells (Medina 2020). Release only; import by SLC13A3 is the separate reaction MAR20238.
   - !!omap
     - id: MAR09031
     - name: Orotate-Glutamate Antiport
@@ -220162,7 +219817,7 @@
     - references: doi:10.1038/s41586-020-2121-3
     - rxnFrom: Recon3D
     - confidence_score: 0.0
-    - notes: Release through PANX1 channels of apoptotic cells, which reduces release of the metabolite (Medina 2020). Import of fumarate is the separate reaction MAR20238.
+    - notes: Release through PANX1 channels of apoptotic cells, which reduces release of the metabolite (Medina 2020). Import of fumarate is the separate reaction MAR20239.
   - !!omap
     - id: MAR09830
     - name: Transport of D-Glucuronate
@@ -246427,30 +246082,6 @@
     - rxnFrom: Recon3D
     - confidence_score: 0.0
   - !!omap
-    - id: MAR11905
-    - name: Peroxynitrite Diffusion, Cytosol
-    - metabolites: !!omap
-      - MAM02714c: -1.0
-      - MAM02714e: 1.0
-    - lower_bound: -1000.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Transport reactions
-    - references: PMID:19267456
-    - rxnFrom: Recon3D
-    - confidence_score: 0.0
-  - !!omap
-    - id: MAR11906
-    - name: Exchange of peroxynitrite
-    - metabolites: !!omap
-      - MAM02714e: -1.0
-    - lower_bound: -1000.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - Exchange/demand reactions
-    - rxnFrom: Recon3D
-    - confidence_score: 0.0
-  - !!omap
     - id: MAR11907
     - name: Exchange of (18R)-HEPE
     - metabolites: !!omap
@@ -249276,22 +248907,6 @@
     - upper_bound: 1000.0
     - subsystem:
       - Transport reactions
-    - rxnFrom: Recon3D
-    - confidence_score: 0.0
-  - !!omap
-    - id: MAR12125
-    - name: Catalase
-    - metabolites: !!omap
-      - MAM02040r: 2.0
-      - MAM02041r: -2.0
-      - MAM02630r: 1.0
-    - lower_bound: 0.0
-    - upper_bound: 1000.0
-    - subsystem:
-      - ROS detoxification
-    - annotation: !!omap
-      - ec-code:
-        - 1.11.1.6
     - rxnFrom: Recon3D
     - confidence_score: 0.0
   - !!omap
@@ -269503,6 +269118,27 @@
     - notes: The aldolase step (SHMT1) is in the cytosol; the carrier is not known.
   - !!omap
     - id: MAR20237
+    - name: NADPH oxidase (superoxide, plasma membrane)
+    - metabolites: !!omap
+      - MAM02039c: 1.0
+      - MAM02554c: 1.0
+      - MAM02555c: -1.0
+      - MAM02630e: -2.0
+      - MAM02631e: 2.0
+    - lower_bound: 0.0
+    - upper_bound: 1000.0
+    - gene_reaction_rule: (ENSG00000007952 and ENSG00000051523 and ENSG00000196408 and ENSG00000188747) or (ENSG00000165168 and ENSG00000051523 and ENSG00000158517 and ENSG00000116701)
+    - subsystem:
+      - ROS detoxification
+    - annotation: !!omap
+      - ec-code:
+        - 1.6.3.-
+    - references: doi:10.1074/jbc.M501882200;doi:10.1074/jbc.M513665200;doi:10.1074/jbc.M305968200;doi:10.1016/j.coi.2019.05.006
+    - rxnFrom: HumanGEM
+    - confidence_score: 0.0
+    - notes: Complexes of NOX1 (with CYBA, NOXO1 and NOXA1) and NOX2 (CYBB, with CYBA, NCF1 and NCF2) at the plasma membrane, releasing superoxide outside the cell. NOX3, NOX4, NOX5 and DUOX1/2 are not represented by this reaction.
+  - !!omap
+    - id: MAR20238
     - name: transport of malate (extracellular to cytosol)
     - metabolites: !!omap
       - MAM02519c: 3.0
@@ -269518,7 +269154,7 @@
     - confidence_score: 0.0
     - notes: SLC13A3 imports malate with three sodium ions (UniProt Q8WWT9); the sodium-coupled succinate reaction MAR04938 is written the same way.
   - !!omap
-    - id: MAR20238
+    - id: MAR20239
     - name: transport of fumarate (extracellular to cytosol)
     - metabolites: !!omap
       - MAM02519c: 3.0
@@ -269675,6 +269311,9 @@
   - !!omap
     - id: ENSG00000007944
     - name: MYLIP
+  - !!omap
+    - id: ENSG00000007952
+    - name: NOX1
   - !!omap
     - id: ENSG00000008130
     - name: NADK
@@ -269960,6 +269599,9 @@
   - !!omap
     - id: ENSG00000051382
     - name: PIK3CB
+  - !!omap
+    - id: ENSG00000051523
+    - name: CYBA
   - !!omap
     - id: ENSG00000052802
     - name: MSMO1
@@ -272156,6 +271798,9 @@
   - !!omap
     - id: ENSG00000116649
     - name: SRM
+  - !!omap
+    - id: ENSG00000116701
+    - name: NCF2
   - !!omap
     - id: ENSG00000116704
     - name: SLC35D1
@@ -274827,6 +274472,9 @@
     - id: ENSG00000158516
     - name: CPA2
   - !!omap
+    - id: ENSG00000158517
+    - name: NCF1
+  - !!omap
     - id: ENSG00000158525
     - name: CPA5
   - !!omap
@@ -275414,6 +275062,9 @@
   - !!omap
     - id: ENSG00000165140
     - name: FBP1
+  - !!omap
+    - id: ENSG00000165168
+    - name: CYBB
   - !!omap
     - id: ENSG00000165195
     - name: PIGA
@@ -277122,6 +276773,9 @@
     - id: ENSG00000188706
     - name: ZDHHC9
   - !!omap
+    - id: ENSG00000188747
+    - name: NOXA1
+  - !!omap
     - id: ENSG00000188784
     - name: PLA2G2E
   - !!omap
@@ -277175,6 +276829,9 @@
   - !!omap
     - id: ENSG00000196371
     - name: FUT4
+  - !!omap
+    - id: ENSG00000196408
+    - name: NOXO1
   - !!omap
     - id: ENSG00000196433
     - name: ASMT

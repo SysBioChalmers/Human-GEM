@@ -49,12 +49,12 @@ MAR09007	notes		SLC19A1 exports AICAR 5'-phosphate in exchange for 5-methyl-THF 
 MAR09030	upper_bound	1000	0	written e <=> c, so negative flux is release
 MAR09030	gene_reaction_rule		ANKH or PANX1	ANKH-expressing cells release malate
 MAR09030	references		doi:10.1371/journal.pgen.1008884;doi:10.1038/s41586-020-2121-3	
-MAR09030	notes		Cells that produce ANKH release malate, citrate and succinate into the medium (HEK293; Szeri 2020), and malate is among the metabolites released through PANX1 from apoptotic cells (Medina 2020). Release only; import by SLC13A3 is the separate reaction MAR20237.	
+MAR09030	notes		Cells that produce ANKH release malate, citrate and succinate into the medium (HEK293; Szeri 2020), and malate is among the metabolites released through PANX1 from apoptotic cells (Medina 2020). Release only; import by SLC13A3 is the separate reaction MAR20238.	
 MAR05303	notes		ATP release in the cell systems studied depends on PANX1, PANX2, ANKH, CALHM1, CALHM2 and ABCC6. ABCC6 does not carry nucleotides itself and induces their release by an unknown mechanism (Jansen 2013); the mechanism of ANKH is not known. Release only.	
 MAR09828	upper_bound	1000	0	written e <=> c, so negative flux is release
 MAR09828	gene_reaction_rule		PANX1	
 MAR09828	references		doi:10.1038/s41586-020-2121-3	
-MAR09828	notes		Release through PANX1 channels of apoptotic cells, which reduces release of the metabolite (Medina 2020). Import of fumarate is the separate reaction MAR20238.	
+MAR09828	notes		Release through PANX1 channels of apoptotic cells, which reduces release of the metabolite (Medina 2020). Import of fumarate is the separate reaction MAR20239.	
 MAR08999	upper_bound	1000	0	written e <=> c, so negative flux is release
 MAR08999	gene_reaction_rule		PANX1	
 MAR08999	references		doi:10.1038/s41586-020-2121-3	

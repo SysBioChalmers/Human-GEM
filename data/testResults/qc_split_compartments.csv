@@ -25,3 +25,4 @@ MAR08996,Uptake of Tetradecanoate,ce,ATP + CoA + myristic acid --> AMP + myristo
 MAR09870,Arachidonate Transport by FATP,ce,arachidonate + ATP + CoA --> AMP + arachidonoyl-CoA + PPi
 MAR09894,Lignocerate Transport by FATP,ce,ATP + CoA + lignocerate --> AMP + PPi + tetracosanoyl-CoA
 MAR20189,Reduction of alpha-tocopheryl quinone by Complex III,cm,alpha-tocopheryl quinone + 2.0 ferricytochrome C + 2.0 H+ + 2.0 ubiquinol --> alpha-tocopheryl hydroquinone + 2.0 ferrocytochrome C + 4.0 H+ + 2.0 ubiquinone
+MAR20237,"NADPH oxidase (superoxide, plasma membrane)",ce,NADPH + 2.0 O2 --> H+ + NADP+ + 2.0 O2-
